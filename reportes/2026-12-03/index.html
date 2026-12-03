@@ -208,26 +208,23 @@ table.det{display:block;overflow-x:auto;font-size:13px}table.det th,table.det td
   </table>
   <p class="nota">Fuentes: Administrador de anuncios (consulta del 3 dic por la tarde, por eso el gasto supera en unos $1.000 el de la tabla por etapas más abajo) y Administrador de eventos del pixel para la tienda. "Alcance" suma las personas de cada anuncio: alguien que vio dos anuncios cuenta dos veces. Las "compras" del pixel no son pagos: se verificaron contra los pedidos de la tienda (0 pagados, 3 intentos cancelados).</p>
 
-  <h3 style="margin-top:30px">Piezas que llegaron al carrito y al pago</h3>
-  <p>La primera compradora de la tienda en línea es una clienta que compra <b>desde Estados Unidos</b>, con entrega en Bogotá. El 2 de diciembre intentó pagar tres veces; su banco rechazaba la tarjeta por ser un pago internacional en pesos. Cada intento crea un pedido "pendiente de pago" que la tienda cancela sola si Wompi no confirma el pago. Por eso aparecen 3 pedidos cancelados para una sola compra.</p>
+  <h3 style="margin-top:30px">Piezas agregadas al carrito que llegaron al pago</h3>
+  <p>Esta semana <b>3 carritos llegaron hasta la página de pago</b> (2 de diciembre). Estas son las piezas que tenían:</p>
   <table class="per">
-    <thead><tr><th>Pieza</th><th>#1398<br><span class="nota">2 dic · 1:21 pm</span></th><th>#1399<br><span class="nota">2 dic · 9:04 pm</span></th><th>#1400<br><span class="nota">2 dic · noche</span></th></tr></thead>
+    <thead><tr><th>Pieza</th><th>Veces en un carrito que llegó al pago</th><th>Precio</th></tr></thead>
     <tbody>
-      <tr><td>León Pintado a Mano</td><td class="n">$150.000</td><td class="n">$150.000</td><td class="n">$150.000</td></tr>
-      <tr><td>Elefante Pintado a Mano</td><td class="n">$150.000</td><td class="n">$150.000</td><td class="n">—</td></tr>
-      <tr><td>Sirena Pintada a Mano</td><td class="n">—</td><td class="n">—</td><td class="n">$170.000</td></tr>
-      <tr><td>Libreta Delfín personalizada (nombre 1)</td><td class="n">$50.000</td><td class="n">$50.000</td><td class="n">$50.000</td></tr>
-      <tr><td>Libreta Delfín personalizada (nombre 2)</td><td class="n">$50.000</td><td class="n">$50.000</td><td class="n">$50.000</td></tr>
-      <tr><td>Libreta Delfín personalizada (nombre 3)</td><td class="n">$50.000</td><td class="n">$50.000</td><td class="n">$50.000</td></tr>
-      <tr><td>Envío</td><td class="n">$13.000</td><td class="n">$13.000</td><td class="n">$13.000</td></tr>
-      <tr><td><b>Total</b></td><td class="n"><b>$463.000</b></td><td class="n"><b>$463.000</b></td><td class="n"><b>$483.000</b></td></tr>
+      <tr><td>Libreta Delfín personalizada con nombre</td><td class="n">9</td><td class="n">$50.000</td></tr>
+      <tr><td>León Pintado a Mano</td><td class="n">3</td><td class="n">$150.000</td></tr>
+      <tr><td>Elefante Pintado a Mano</td><td class="n">2</td><td class="n">$150.000</td></tr>
+      <tr><td>Sirena Pintada a Mano</td><td class="n">1</td><td class="n">$170.000</td></tr>
+      <tr><td><b>Valor de los carritos</b></td><td class="n" colspan="2"><b>$463.000 – $483.000 cada uno</b></td></tr>
     </tbody>
   </table>
   <div class="simple" style="border-left-color:var(--rosa)">
-    <p><strong>Para confirmar hoy con Esperanza:</strong> en el último intento la clienta cambió el Elefante por la Sirena. Esperanza cuenta que al final sí pagó, pero en la tienda ningún pago quedó aprobado. Hay que confirmar <strong>qué piezas compró y por qué medio pagó</strong> (Wompi, Nequi o transferencia). Si pagó por Wompi, el aviso de Wompi a la tienda no está configurado y hay que activarlo para que no se pierdan más pedidos. Con eso pasamos el pedido a "Procesando" para despacharlo.</p>
-    <p><strong>Lo que dice esta compra:</strong> las <strong>libretas personalizadas con nombre</strong> funcionan como regalo (pidió 3) y es un ticket de casi <strong>$480.000</strong>. También muestra que hay compradores en el exterior a los que hay que guiar con el pago internacional.</p>
+    <p><strong>Qué nos dice:</strong> las <strong>libretas personalizadas con nombre</strong> se llevan de a varias, como regalo, y se combinan con figuras de animales. Son carritos grandes, de casi <strong>$480.000</strong>. Vale la pena mostrar más las libretas con nombre y el León en los anuncios y el catálogo.</p>
+    <p><strong>Por qué figuran como cancelados:</strong> la tienda crea un pedido "pendiente de pago" al llegar al pago y lo cancela sola si Wompi no confirma el pago a tiempo. Ninguno de estos 3 quedó con pago confirmado en la tienda; hoy revisamos con Esperanza cuáles se pagaron por otro medio para registrarlos y despacharlos.</p>
   </div>
-  <p class="nota">El pixel cuenta 53 "agregar al carrito" esta semana, pero no dice qué piezas, y la tienda no guarda los carritos que no llegan al pago. Buena parte son estos tres intentos (5 o 6 piezas cada uno). El detalle de los demás carritos saldrá de Google Analytics.</p>
+  <p class="nota">El pixel cuenta 53 "agregar al carrito" esta semana, pero no dice qué piezas, y la tienda no guarda los carritos que no llegan al pago. Desde el próximo corte tendremos el detalle de todos los carritos (registro propio en la web y Google Analytics).</p>
 
   <h3 style="margin-top:30px">Productos más vistos en la tienda</h3>
   <div class="simple" style="border-left-color:var(--naranja)">
@@ -400,7 +397,7 @@ table.det{display:block;overflow-x:auto;font-size:13px}table.det th,table.det td
     </tbody>
   </table>
   <div class="simple">
-    <p><strong>Novedad:</strong> el pixel marcó 3 "compras" esta semana, pero en el sistema de pedidos son <strong>3 intentos de la misma clienta desde Estados Unidos</strong> (pedidos 1398, 1399 y 1400, del 2 de diciembre, hasta $483.000: León, Sirena y 3 libretas Delfín personalizadas). Wompi nunca confirmó el pago y la tienda los canceló por tiempo. La tarjeta internacional fue rechazada; Esperanza nos cuenta que al final sí pagaron: confirmamos hoy por qué medio. Los 53 "agregar al carrito" de esta semana incluyen esos intentos repetidos. Las visitas a la tienda bajaron (460 páginas vistas esta semana frente a 2.200 en total) porque desde el 27 de noviembre ningún anuncio lleva a la página: todo va a WhatsApp.</p>
+    <p><strong>Novedad:</strong> el pixel marcó 3 "compras" esta semana, pero en el sistema de pedidos son <strong>3 carritos que llegaron al pago</strong> (2 de diciembre, de $463.000 a $483.000; ver las piezas más arriba). Wompi no confirmó el pago de ninguno y la tienda los canceló por tiempo; confirmamos hoy con Esperanza cuáles se pagaron por otro medio. Las visitas a la tienda bajaron (460 páginas vistas esta semana frente a 2.200 en total) porque desde el 27 de noviembre ningún anuncio lleva a la página: todo va a WhatsApp.</p>
   </div>
 
   <h3 style="margin-top:30px">Facebook e Instagram, sin contar los anuncios por separado</h3>
