@@ -13,6 +13,7 @@ Pauta: **$600.000**, 18 nov – 18 dic 2026, cuenta publicitaria CP Artify.
 | Corte | Período | Carpeta |
 |---|---|---|
 | 26 nov 2026 | 18 – 25 nov (primera semana) | `reportes/2026-11-26/` |
+| 3 dic 2026 | 18 nov – 3 dic (todo a WhatsApp desde el 1 dic) | `reportes/2026-12-03/` |
 
 ## Proceso de cada corte
 1. Ads Manager → Anuncios → Columnas "Rendimiento y clics" → copiar a `data/AAAA-MM-DD_anuncios.csv`.

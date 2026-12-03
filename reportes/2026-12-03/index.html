@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Informe de campañas · Esperanza Arcila · 3 dic 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--crema:#FBF6EE;--papel:#fff;--tinta:#2B1D17;--suave:#6b5a50;--linea:#e7dccd;--vino:#5C1F2E;--teal:#1FA898;--rosa:#E8418A;--naranja:#F06A1E;--morado:#7A3E9A}
+*{box-sizing:border-box}
+body{margin:0;background:var(--crema);color:var(--tinta);font:16px/1.6 Manrope,system-ui,sans-serif}
+.wrap{max-width:980px;margin:0 auto;padding:40px 20px 80px}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.15;margin:0}
+h1{font-size:clamp(34px,6vw,56px);letter-spacing:-.01em}
+h1 em,h2 em{font-style:italic;font-weight:400;color:var(--vino)}
+h2{font-size:30px;margin-bottom:14px}
+h3{font-size:20px;margin-bottom:6px}
+.kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--suave);font-weight:700}
+header{border-bottom:2px solid var(--tinta);padding-bottom:24px;margin-bottom:36px}
+header .meta{display:flex;flex-wrap:wrap;gap:8px 28px;margin-top:16px;color:var(--suave);font-size:14px}
+section{margin:0 0 52px;break-inside:avoid}
+.lead{font-size:19px;max-width:760px}
+.simple{background:var(--papel);border-left:6px solid var(--teal);padding:22px 26px;border-radius:4px;margin:22px 0}
+.simple p{margin:.4em 0}
+.simple strong{color:var(--vino)}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:20px}
+.kpi{background:var(--papel);border:1px solid var(--linea);border-radius:6px;padding:18px}
+.kpi b{display:block;font-family:Fraunces,serif;font-size:34px;font-weight:600;line-height:1.1}
+.kpi span{font-size:13px;color:var(--suave)}
+.kpi.ok b{color:var(--teal)} .kpi.alerta b{color:var(--naranja)} .kpi.cero b{color:var(--rosa)}
+table{width:100%;border-collapse:collapse;background:var(--papel);border:1px solid var(--linea);font-size:15px}
+th,td{padding:11px 14px;text-align:right;border-bottom:1px solid var(--linea)}
+th:first-child,td:first-child{text-align:left}
+th{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--suave);font-weight:700;background:#fdfaf5}
+td.n{font-variant-numeric:tabular-nums}
+.camp{display:grid;grid-template-columns:150px 1fr;gap:22px;background:var(--papel);border:1px solid var(--linea);border-radius:6px;padding:20px;margin-bottom:16px}
+.camp img{width:150px;border-radius:4px;display:block}
+.tag{display:inline-block;font-size:12px;font-weight:700;padding:3px 10px;border-radius:99px;margin-left:8px;vertical-align:middle}
+.tag.ok{background:#dff4f1;color:#0f6f64}.tag.mal{background:#fde7d9;color:#a8430c}.tag.prog{background:#efe6f5;color:var(--morado)}
+.mini{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:12px}
+.mini div{background:var(--crema);border-radius:4px;padding:10px 12px}
+.mini b{display:block;font-size:20px;font-family:Fraunces,serif}
+.mini span{font-size:12px;color:var(--suave)}
+.embudo{display:flex;flex-direction:column;gap:8px;margin-top:16px}
+.paso{display:grid;grid-template-columns:220px 1fr 90px;align-items:center;gap:14px}
+.barra{height:26px;background:var(--linea);border-radius:3px;overflow:hidden}
+.barra i{display:block;height:100%;background:var(--teal)}
+.paso.rojo .barra i{background:var(--rosa)}
+.paso b{text-align:right;font-variant-numeric:tabular-nums}
+.ig{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin-top:16px}
+.ig figure{margin:0;font-size:12px;color:var(--suave)}
+.ig img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:3px;display:block}
+.ig .falta img{opacity:.35;filter:grayscale(1)}
+.ig figcaption b{color:var(--tinta)}
+ol.recos{padding-left:0;list-style:none;counter-reset:r}
+ol.recos li{counter-increment:r;background:var(--papel);border:1px solid var(--linea);border-radius:6px;padding:18px 20px 18px 70px;position:relative;margin-bottom:12px}
+ol.recos li::before{content:counter(r);position:absolute;left:20px;top:14px;font-family:Fraunces,serif;font-size:34px;color:var(--vino)}
+.nota{font-size:13px;color:var(--suave)}
+footer{border-top:1px solid var(--linea);padding-top:18px;font-size:13px;color:var(--suave)}
+@media (max-width:720px){.kpis{grid-template-columns:repeat(2,1fr)}.camp{grid-template-columns:1fr}.ig{grid-template-columns:repeat(3,1fr)}.paso{grid-template-columns:120px 1fr 60px}table{font-size:13px}th,td{padding:8px}}
+@media print{body{background:#fff}.wrap{padding:0 10mm}section{margin-bottom:28px}.kpi,.camp,table,.simple,ol.recos li{border-color:#ddd}}
+.tl{list-style:none;padding:0;margin:18px 0 0;border-left:3px solid var(--linea)}
+.tl li{position:relative;padding:0 0 16px 24px}
+.tl li::before{content:"";position:absolute;left:-8px;top:6px;width:13px;height:13px;border-radius:50%;background:var(--papel);border:3px solid var(--teal)}
+.tl li.hoy::before{background:var(--rosa);border-color:var(--rosa)}
+.tl li.meta::before{background:var(--vino);border-color:var(--vino)}
+.tl li>b:first-child{display:block;font-family:Fraunces,serif;font-size:18px}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px}
+.duo .camp{grid-template-columns:120px 1fr;margin:0}
+.duo .camp img{width:120px}
+.cat{display:grid;grid-template-columns:1.25fr 1fr;gap:24px;align-items:center}
+.cat img{width:100%;border-radius:6px;border:1px solid var(--linea)}
+.guion{background:#e7f6f3;border-radius:10px 10px 10px 2px;padding:14px 18px;margin:10px 0;max-width:560px;font-size:16px}
+.guion small{display:block;color:var(--suave);font-size:12px;margin-bottom:4px}
+.llenar td:last-child{min-width:140px;border-left:1px dashed var(--linea)}
+.ig{grid-template-columns:repeat(9,1fr)}
+.ig figure.prog img{outline:3px solid var(--morado);outline-offset:-3px}
+.per td:nth-child(2),.per th:nth-child(2){text-align:left}
+.per td:nth-child(2),.per th:nth-child(2){text-align:left}
+.btn{display:inline-block;background:var(--vino);color:#fff;text-decoration:none;padding:10px 18px;border-radius:99px;font-weight:700;font-size:14px}
+@media (max-width:720px){table{display:block;overflow-x:auto}.duo .camp{grid-template-columns:1fr}.duo,.cat{grid-template-columns:1fr}.ig{grid-template-columns:repeat(3,1fr)}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="kicker">Esperanza Arcila · Arte que transforma · Informe de campañas Nº 02</div>
+  <h1>Volvimos a encender: <em>todo va a tu WhatsApp, con catálogo y precios</em></h1>
+  <div class="meta">
+    <span><b>Corte:</b> 3 de diciembre de 2026</span>
+    <span><b>Período:</b> 18 nov – 3 dic (foco: 1 al 3 de diciembre)</span>
+    <span><b>Pauta total:</b> $600.000 · termina el 15 dic</span>
+    <span><b>Preparado por:</b> We Rock</span>
+  </div>
+</header>
+
+<section>
+  <h2>Qué pasó <em>y cuándo</em></h2>
+  <ul class="tl">
+    <li><b>18 de noviembre</b>Arrancan los anuncios: uno lleva a WhatsApp (C1) y otro a la tienda en línea (C2).</li>
+    <li><b>26 de noviembre · Informe Nº 01</b>Vemos que la gente llega pero no compra en la página. Decidimos con Esperanza: <b>llevar todo a WhatsApp</b> y darle un <b>catálogo con precios</b> para vender ahí mismo.</li>
+    <li><b>1 de diciembre · volvimos a encender</b>Apagamos los anuncios de la tienda (C2) y el de remarketing (C3). Todo el dinero que quedaba pasó a WhatsApp (C1) hasta el 15 de diciembre. Se creó un anuncio nuevo: <b>carrusel de 10 piezas de Navidad con su precio</b>. Ese mismo día Esperanza recibió el <b>catálogo de Navidad</b> en sus dos WhatsApp y salieron 3 publicaciones nuevas en Instagram y Facebook.</li>
+    <li class="hoy"><b>3 de diciembre · hoy</b>Segundo corte: en tres días llegaron 19 conversaciones nuevas por WhatsApp.</li>
+    <li class="meta"><b>15 y 16 de diciembre</b>Terminan los anuncios (15) y se cierran los pedidos de Navidad (16).</li>
+  </ul>
+</section>
+
+<section>
+  <h2>En pocas palabras</h2>
+  <div class="simple">
+    <p>Desde que volvimos a encender el 1 de diciembre, <strong>19 personas escribieron por WhatsApp en solo tres días</strong>: tantas como en las dos semanas anteriores juntas.</p>
+    <p>El anuncio nuevo, el que muestra <strong>las piezas con su precio</strong>, consigue cada conversación <strong>a casi la mitad del costo</strong> que el video. Por eso le vamos a dar más espacio.</p>
+    <p>Ahora el paso más importante está en el WhatsApp: <strong>a cada persona que escriba, enviarle el catálogo y preguntarle cuál pieza le gustó</strong>. En esta reunión anotamos cuántas de esas conversaciones ya se volvieron venta.</p>
+  </div>
+  <div class="kpis">
+    <div class="kpi"><b>$187.186</b><span>invertidos de $600.000 (31 %). Quedan $412.814 hasta el 15 dic</span></div>
+    <div class="kpi ok"><b>19</b><span>conversaciones por WhatsApp del 1 al 3 de diciembre (38 en total desde el 18 nov)</span></div>
+    <div class="kpi ok"><b>$2.128</b><span>por conversación con el carrusel con precios, frente a $4.057 con el video</span></div>
+    <div class="kpi alerta"><b>¿?</b><span>ventas por WhatsApp desde el 1 dic: las contamos hoy con Esperanza</span></div>
+  </div>
+</section>
+
+<section>
+  <h2>Los anuncios <em>desde el 1 de diciembre</em></h2>
+  <div class="duo">
+    <div class="camp">
+      <img src="img/carrusel1.jpg" alt="Tarjeta del carrusel: Santa Claus con precio">
+      <div>
+        <h3>Carrusel con precios <span class="tag ok">Más barato</span></h3>
+        <p>10 piezas de Navidad, cada una con foto y precio, y botón para escribir por WhatsApp.</p>
+        <div class="mini" style="grid-template-columns:1fr 1fr">
+          <div><b>2</b><span>conversaciones</span></div>
+          <div><b>$2.128</b><span>costo c/u</span></div>
+        </div>
+        <p class="nota">Gastado: $4.256 · 407 personas alcanzadas. Meta todavía le da poco dinero (6 %) porque es nuevo.</p>
+      </div>
+    </div>
+    <div class="camp">
+      <img src="img/reel01.jpg" alt="Portada del Reel Me olvidé de vivir">
+      <div>
+        <h3>Video "Me olvidé de vivir" <span class="tag prog">El que más trae</span></h3>
+        <p>La historia de Esperanza, con botón para escribir por WhatsApp. Sigue enamorando: 8 de cada 100 personas que lo ven le dan clic.</p>
+        <div class="mini" style="grid-template-columns:1fr 1fr">
+          <div><b>17</b><span>conversaciones</span></div>
+          <div><b>$4.057</b><span>costo c/u</span></div>
+        </div>
+        <p class="nota">Gastado: $68.975 · 2.336 personas alcanzadas.</p>
+      </div>
+    </div>
+  </div>
+
+  <h3 style="margin-top:34px">Todo el período, de un vistazo</h3>
+  <table class="per">
+    <thead><tr><th>Etapa</th><th>Anuncio</th><th>Gasto</th><th>Resultado</th><th>Costo c/u</th></tr></thead>
+    <tbody>
+      <tr><td>18 – 30 nov</td><td>C2 · Video → tienda en línea</td><td class="n">$41.082</td><td class="n">587 visitas a la tienda</td><td class="n">$70</td></tr>
+      <tr><td>18 – 30 nov</td><td>C1 · Video → WhatsApp</td><td class="n">$72.873</td><td class="n">19 conversaciones</td><td class="n">$3.835</td></tr>
+      <tr><td>1 – 3 dic</td><td>C1 · Video → WhatsApp</td><td class="n">$68.975</td><td class="n">17 conversaciones</td><td class="n">$4.057</td></tr>
+      <tr><td>1 – 3 dic</td><td>C1 · Carrusel con precios → WhatsApp</td><td class="n">$4.256</td><td class="n">2 conversaciones</td><td class="n">$2.128</td></tr>
+      <tr><td><b>Total</b></td><td></td><td class="n"><b>$187.186</b></td><td class="n"><b>38 chats · 587 visitas</b></td><td></td></tr>
+    </tbody>
+  </table>
+  <p class="nota">Fuente: Administrador de anuncios de Meta, cuenta CP Artify, consultado el 3 dic 2026. C1 acumula 5.549 personas alcanzadas y C2 6.718. El carrusel lleva muy pocos días y muy poco gasto: el costo de $2.128 es una primera señal, no un resultado definitivo.</p>
+</section>
+
+<section>
+  <h2>El catálogo de <em>Navidad</em></h2>
+  <div class="cat">
+    <img src="img/catalogo.jpg" alt="Páginas del catálogo de Navidad: fotos completas de cada pieza con su precio">
+    <div>
+      <p><b>80 páginas, cada pieza con dos fotos grandes, su nombre, su historia y su precio.</b> Pesa 9 MB, así que se envía por WhatsApp sin problema.</p>
+      <p>Se envió el 1 de diciembre a los dos WhatsApp de Esperanza (el personal y el de la tienda), con las instrucciones para reenviarlo: <i>dejar el dedo presionado sobre el archivo, tocar la flechita de Reenviar y escoger a la persona.</i></p>
+      <p><a class="btn" href="https://werockagencia.github.io/esperanza-arcila-reportes/catalogo/Catalogo-Navidad-2026-Esperanza-Arcila.pdf">Abrir el catálogo</a></p>
+    </div>
+  </div>
+  <h3 style="margin-top:28px">Cómo responder cuando alguien escribe</h3>
+  <p>Tres mensajes, siempre los mismos. Se pueden guardar y copiar:</p>
+  <div class="guion"><small>1 · Apenas escriben</small>¡Hola! Qué alegría que te gusten mis piezas. Te comparto mi catálogo de Navidad con todas las piezas y sus precios. <i>(y reenviar el catálogo)</i></div>
+  <div class="guion"><small>2 · Después de que lo vean</small>¿Cuál te gustó más? Te la aparto. Cada pieza la pinto a mano y la tengo lista en 5 a 8 días hábiles.</div>
+  <div class="guion"><small>3 · Cuando escogen</small>¡Hermosa elección! Te envío el enlace de la pieza para pagar con tarjeta, PSE o Nequi. Me envías tu dirección y la mando. Los pedidos de Navidad van hasta el 16 de diciembre.</div>
+  <p class="nota">Lo que nunca hay que hacer: responder solo "mira la página web". Así se perdieron las 22 conversaciones de noviembre.</p>
+</section>
+
+<section>
+  <h2>Para llenar <em>hoy en la reunión</em></h2>
+  <p>Los anuncios nos dicen cuántas personas escriben. Lo que pasa después solo lo sabe Esperanza:</p>
+  <table class="llenar">
+    <thead><tr><th>Pregunta</th><th>Respuesta</th></tr></thead>
+    <tbody>
+      <tr><td>¿Cuántas personas le escribieron por WhatsApp desde el 1 de diciembre?</td><td></td></tr>
+      <tr><td>¿A cuántas les envió el catálogo?</td><td></td></tr>
+      <tr><td>¿Cuántas compraron? ¿Qué piezas y por cuánto?</td><td></td></tr>
+      <tr><td>¿Qué preguntan más? (precio, envío, tamaño, si se puede personalizar)</td><td></td></tr>
+      <tr><td>¿Entró algún pedido por la página web?</td><td></td></tr>
+      <tr><td>¿Tiene piezas listas o hay que pintarlas? ¿Cuántas alcanza a entregar antes del 16?</td><td></td></tr>
+    </tbody>
+  </table>
+  <div class="simple">
+    <p><strong>Para tener presente:</strong> una pieza cuesta en promedio unos $150.000. Con <strong>4 piezas vendidas se paga toda la pauta</strong> ($600.000). Con lo que queda de pauta esperamos entre <strong>100 y 190 conversaciones más</strong> hasta el 15 de diciembre, según cuánto alcance a mostrarse el carrusel.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Instagram y Facebook <em>al día</em></h2>
+  <p>El perfil pasó de 3 a <b>6 publicaciones</b> y de 22 a <b>31 seguidores</b>. Ya quedaron programadas las publicaciones hasta el cierre de Navidad, tres por semana:</p>
+  <div class="ig">
+    <figure><img src="img/p08lib.jpg" alt=""><figcaption><b>Libretas</b><br>Publicado 1 dic</figcaption></figure>
+    <figure><img src="img/p06.jpg" alt=""><figcaption><b>Guía de regalos</b><br>Publicado 1 dic</figcaption></figure>
+    <figure><img src="img/p04.jpg" alt=""><figcaption><b>Navidad pintada a mano</b><br>Publicado 1 dic</figcaption></figure>
+    <figure class="prog"><img src="img/p-r8.jpg" alt=""><figcaption><b>Video Navidad en familia</b><br>vie 4 dic · 7 pm</figcaption></figure>
+    <figure class="prog"><img src="img/p07.jpg" alt=""><figcaption><b>Así nace una pieza</b><br>lun 7 dic · 12 m</figcaption></figure>
+    <figure class="prog"><img src="img/p08.jpg" alt=""><figcaption><b>Regalos pequeños, con alma</b><br>mié 9 dic · 7 pm</figcaption></figure>
+    <figure class="falta"><img src="img/p-r4.jpg" alt=""><figcaption><b>Video Pinto emociones</b><br>vie 11 dic · por subir</figcaption></figure>
+    <figure class="prog"><img src="img/p11.jpg" alt=""><figcaption><b>Faltan 3 días</b><br>lun 14 dic · 7 pm</figcaption></figure>
+    <figure class="prog"><img src="img/p12.jpg" alt=""><figcaption><b>Hoy es el último día</b><br>mié 16 dic · 9 am</figcaption></figure>
+  </div>
+  <p class="nota">Las publicaciones no llevan enlaces en el texto (Meta solo permite dos al mes sin pagar suscripción) y dicen "WhatsApp y tienda en el perfil". Por eso es urgente la biografía: hoy todavía muestra la dirección de la casa y el enlace viejo w.app/artifyart.</p>
+</section>
+
+<section>
+  <h2>Plan hasta el <em>15 de diciembre</em></h2>
+  <table>
+    <thead><tr><th>Acción concreta</th><th>Quién</th><th>Cuándo</th></tr></thead>
+    <tbody>
+      <tr><td>Responder cada conversación con el catálogo y los tres mensajes de arriba. Anotar quién compró y qué pieza.</td><td>Esperanza</td><td>desde hoy</td></tr>
+      <tr><td>Darle más espacio al carrusel con precios (sale a la mitad del costo) y revisar a los dos días si se mantiene.</td><td>We Rock</td><td>4 dic</td></tr>
+      <tr><td>Cambiar la biografía de Instagram: quitar la dirección de la casa y poner el WhatsApp de pedidos y esperanzaarcila.com.</td><td>We Rock, con el número que confirme Esperanza</td><td>4 dic</td></tr>
+      <tr><td>Contestar los comentarios pendientes en Facebook (entre ellos la pregunta de precio de Victoria Beltrán).</td><td>We Rock</td><td>4 dic</td></tr>
+      <tr><td>Subir el video "Pinto emociones" del 11 de diciembre y programar las publicaciones de Navidad y enero.</td><td>We Rock</td><td>5 dic</td></tr>
+      <tr><td>Pasar el WhatsApp de la tienda a WhatsApp Business: mensaje de bienvenida automático, respuestas rápidas y catálogo dentro del chat. También permite crear anuncios nuevos a WhatsApp.</td><td>Esperanza decide · We Rock configura</td><td>esta semana</td></tr>
+      <tr><td>Próximo corte de resultados, con las ventas que anote Esperanza.</td><td>We Rock + Esperanza</td><td>10 dic</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<footer>We Rock · Informe de campañas Meta Ads Nº 02 · Esperanza Arcila · Corte 3 de diciembre de 2026 · Datos: Administrador de anuncios de Meta (cuenta CP Artify) e Instagram @esperanza_arcila_arte. Informe anterior: <a href="../2026-11-26/">26 de noviembre</a>.</footer>
+</div>
+</body>
+</html>
