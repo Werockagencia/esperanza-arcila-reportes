@@ -78,6 +78,19 @@ footer{border-top:1px solid var(--linea);padding-top:18px;font-size:13px;color:v
 .ig figure.prog img{outline:3px solid var(--morado);outline-offset:-3px}
 .per td:nth-child(2),.per th:nth-child(2){text-align:left}
 .per td:nth-child(2),.per th:nth-child(2){text-align:left}
+.bloques{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px}
+.bloque{background:var(--papel);border:1px solid var(--linea);border-radius:6px;padding:20px;border-top:6px solid var(--teal)}
+.bloque.acu{border-top-color:var(--vino)}
+.bq-tit{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:12px}
+.bq-tit span{font-family:Fraunces,serif;font-size:22px;font-weight:600}
+.bq-tit small{color:var(--suave);font-size:13px}
+.bq-kpis{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:14px}
+.bq-kpis div{background:var(--crema);border-radius:4px;padding:10px 12px}
+.bq-kpis b{display:block;font-family:Fraunces,serif;font-size:24px;line-height:1.1}
+.bloque.sem .bq-kpis b{color:#0f6f64}.bloque.acu .bq-kpis b{color:var(--vino)}
+.bq-kpis span{font-size:12px;color:var(--suave)}
+.bq-t{border:0;font-size:14px}.bq-t td{padding:7px 4px}
+@media (max-width:720px){.bloques{grid-template-columns:1fr}.bq-t{display:table}}
 .btn{display:inline-block;background:var(--vino);color:#fff;text-decoration:none;padding:10px 18px;border-radius:99px;font-weight:700;font-size:14px}
 @media (max-width:720px){table{display:block;overflow-x:auto}.duo .camp{grid-template-columns:1fr}.duo,.cat{grid-template-columns:1fr}.ig{grid-template-columns:repeat(3,1fr)}}
 </style>
@@ -90,7 +103,7 @@ footer{border-top:1px solid var(--linea);padding-top:18px;font-size:13px;color:v
   <h1>Volvimos a encender: <em>todo va a tu WhatsApp, con catálogo y precios</em></h1>
   <div class="meta">
     <span><b>Corte:</b> 3 de diciembre de 2026</span>
-    <span><b>Período:</b> 18 nov – 3 dic (foco: 1 al 3 de diciembre)</span>
+    <span><b>Esta semana:</b> 26 nov – 3 dic · <b>Acumulado:</b> 18 nov – 3 dic</span>
     <span><b>Pauta total:</b> $600.000 · termina el 15 dic</span>
     <span><b>Preparado por:</b> We Rock</span>
   </div>
@@ -101,6 +114,7 @@ footer{border-top:1px solid var(--linea);padding-top:18px;font-size:13px;color:v
   <ul class="tl">
     <li><b>18 de noviembre</b>Arrancan los anuncios: uno lleva a WhatsApp (C1) y otro a la tienda en línea (C2).</li>
     <li><b>26 de noviembre · Informe Nº 01</b>Vemos que la gente llega pero no compra en la página. Decidimos con Esperanza: <b>llevar todo a WhatsApp</b> y darle un <b>catálogo con precios</b> para vender ahí mismo.</li>
+    <li><b>27 al 30 de noviembre · pausa</b>Los anuncios estuvieron apagados ($0 invertidos) mientras preparábamos el catálogo y el anuncio con precios.</li>
     <li><b>1 de diciembre · volvimos a encender</b>Apagamos los anuncios de la tienda (C2) y el de remarketing (C3). Todo el dinero que quedaba pasó a WhatsApp (C1) hasta el 15 de diciembre. Se creó un anuncio nuevo: <b>carrusel de 10 piezas de Navidad con su precio</b>. Ese mismo día Esperanza recibió el <b>catálogo de Navidad</b> en sus dos WhatsApp y salieron 3 publicaciones nuevas en Instagram y Facebook.</li>
     <li class="hoy"><b>3 de diciembre · hoy</b>Segundo corte: en tres días llegaron 19 conversaciones nuevas por WhatsApp.</li>
     <li class="meta"><b>15 y 16 de diciembre</b>Terminan los anuncios (15) y se cierran los pedidos de Navidad (16).</li>
@@ -110,15 +124,92 @@ footer{border-top:1px solid var(--linea);padding-top:18px;font-size:13px;color:v
 <section>
   <h2>En pocas palabras</h2>
   <div class="simple">
-    <p>Desde que volvimos a encender el 1 de diciembre, <strong>19 personas escribieron por WhatsApp en solo tres días</strong>: tantas como en las dos semanas anteriores juntas.</p>
+    <p>Desde que volvimos a encender el 1 de diciembre, <strong>19 personas escribieron por WhatsApp en solo tres días</strong>: tantas como en los nueve días de noviembre en que los anuncios estuvieron prendidos.</p>
     <p>El anuncio nuevo, el que muestra <strong>las piezas con su precio</strong>, consigue cada conversación <strong>a casi la mitad del costo</strong> que el video. Por eso le vamos a dar más espacio.</p>
     <p>Ahora el paso más importante está en el WhatsApp: <strong>a cada persona que escriba, enviarle el catálogo y preguntarle cuál pieza le gustó</strong>. En esta reunión anotamos cuántas de esas conversaciones ya se volvieron venta.</p>
   </div>
   <div class="kpis">
-    <div class="kpi"><b>$187.186</b><span>invertidos de $600.000 (31 %). Quedan $412.814 hasta el 15 dic</span></div>
+    <div class="kpi"><b>$188.232</b><span>invertidos de $600.000 (31 %). Quedan $411.768 hasta el 15 dic</span></div>
     <div class="kpi ok"><b>19</b><span>conversaciones por WhatsApp del 1 al 3 de diciembre (38 en total desde el 18 nov)</span></div>
     <div class="kpi ok"><b>$2.128</b><span>por conversación con el carrusel con precios, frente a $4.057 con el video</span></div>
     <div class="kpi alerta"><b>¿?</b><span>ventas por WhatsApp desde el 1 dic: las contamos hoy con Esperanza</span></div>
+  </div>
+</section>
+
+<section id="semana-acumulado">
+  <h2>Esta semana <em>y todo lo acumulado</em></h2>
+  <p class="lead">Desde ahora nos reunimos <b>cada semana</b>. Cada informe trae siempre dos bloques: <b>lo que pasó en los 7 días desde la reunión anterior</b> y <b>la suma de todo desde que arrancamos el 18 de noviembre</b>.</p>
+  <div class="bloques">
+    <div class="bloque sem">
+      <div class="bq-tit"><span>1 · Esta semana</span><small>26 nov – 3 dic</small></div>
+      <div class="bq-kpis">
+        <div><b>21</b><span>conversaciones por WhatsApp</span></div>
+        <div><b>$91.751</b><span>invertidos</span></div>
+        <div><b>87</b><span>visitas a la tienda desde anuncios (solo el 26 nov)</span></div>
+        <div><b>4.975</b><span>veces que se mostraron los anuncios</span></div>
+      </div>
+      <table class="bq-t">
+        <tr><td>Personas alcanzadas (suma por anuncio)</td><td class="n">4.288</td></tr>
+        <tr><td>Días con anuncios prendidos</td><td class="n">4 de 8 (pausa 27–30 nov)</td></tr>
+        <tr><td>Tienda: páginas vistas</td><td class="n">460</td></tr>
+        <tr><td>Tienda: vieron una pieza</td><td class="n">79</td></tr>
+        <tr><td>Tienda: agregaron al carrito</td><td class="n">53</td></tr>
+        <tr><td>Tienda: llegaron a pagar</td><td class="n">8</td></tr>
+        <tr><td><b>Tienda: compras registradas</b></td><td class="n"><b>3</b></td></tr>
+        <tr><td>Seguidores nuevos en Instagram</td><td class="n">+9 (22 → 31)</td></tr>
+        <tr><td>Comentarios nuevos en el anuncio del video</td><td class="n">+8</td></tr>
+      </table>
+    </div>
+    <div class="bloque acu">
+      <div class="bq-tit"><span>2 · Acumulado</span><small>18 nov – 3 dic</small></div>
+      <div class="bq-kpis">
+        <div><b>38</b><span>conversaciones por WhatsApp</span></div>
+        <div><b>$188.232</b><span>invertidos de $600.000 (31 %)</span></div>
+        <div><b>587</b><span>visitas a la tienda desde anuncios</span></div>
+        <div><b>15.630</b><span>veces que se mostraron los anuncios</span></div>
+      </div>
+      <table class="bq-t">
+        <tr><td>Personas alcanzadas (suma por anuncio)</td><td class="n">12.338</td></tr>
+        <tr><td>Días con anuncios prendidos</td><td class="n">12 de 16</td></tr>
+        <tr><td>Tienda: páginas vistas</td><td class="n">2.200</td></tr>
+        <tr><td>Tienda: vieron una pieza</td><td class="n">303</td></tr>
+        <tr><td>Tienda: agregaron al carrito</td><td class="n">59</td></tr>
+        <tr><td>Tienda: llegaron a pagar</td><td class="n">10</td></tr>
+        <tr><td><b>Tienda: compras registradas</b></td><td class="n"><b>3</b></td></tr>
+        <tr><td>Seguidores en Instagram</td><td class="n">31</td></tr>
+        <tr><td>Reacciones · comentarios · compartidos (anuncio del video en Facebook)</td><td class="n">188 · 24 · 13</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <h3 style="margin-top:30px">Por anuncio · <em>esta semana</em> (26 nov – 3 dic)</h3>
+  <table class="per">
+    <thead><tr><th>Campaña</th><th>Anuncio</th><th>Gasto</th><th>Impresiones</th><th>Alcance</th><th>Resultados</th><th>Costo c/u</th></tr></thead>
+    <tbody>
+      <tr><td>C1</td><td>Video "Me olvidé de vivir" → WhatsApp</td><td class="n">$81.383</td><td class="n">3.251</td><td class="n">2.645</td><td class="n">19 chats</td><td class="n">$4.283</td></tr>
+      <tr><td>C1</td><td>Carrusel con precios → WhatsApp</td><td class="n">$4.256</td><td class="n">477</td><td class="n">407</td><td class="n">2 chats</td><td class="n">$2.128</td></tr>
+      <tr><td>C2</td><td>Video → tienda (solo 26 nov)</td><td class="n">$6.112</td><td class="n">1.247</td><td class="n">1.236</td><td class="n">87 visitas</td><td class="n">$70</td></tr>
+      <tr><td>C3</td><td>Remarketing</td><td class="n">$0</td><td class="n">—</td><td class="n">—</td><td class="n">apagada</td><td class="n">—</td></tr>
+      <tr><td><b>Total</b></td><td></td><td class="n"><b>$91.751</b></td><td class="n"><b>4.975</b></td><td class="n"><b>4.288</b></td><td class="n"><b>21 chats · 87 visitas</b></td><td></td></tr>
+    </tbody>
+  </table>
+
+  <h3 style="margin-top:26px">Por anuncio · <em>acumulado</em> (18 nov – 3 dic)</h3>
+  <table class="per">
+    <thead><tr><th>Campaña</th><th>Anuncio</th><th>Gasto</th><th>Impresiones</th><th>Alcance</th><th>Resultados</th><th>Costo c/u</th></tr></thead>
+    <tbody>
+      <tr><td>C1</td><td>Video "Me olvidé de vivir" → WhatsApp</td><td class="n">$142.894</td><td class="n">6.960</td><td class="n">5.213</td><td class="n">36 chats</td><td class="n">$3.969</td></tr>
+      <tr><td>C1</td><td>Carrusel con precios → WhatsApp</td><td class="n">$4.256</td><td class="n">477</td><td class="n">407</td><td class="n">2 chats</td><td class="n">$2.128</td></tr>
+      <tr><td>C2</td><td>Video → tienda</td><td class="n">$41.082</td><td class="n">8.193</td><td class="n">6.718</td><td class="n">587 visitas</td><td class="n">$70</td></tr>
+      <tr><td>C3</td><td>Remarketing</td><td class="n">$0</td><td class="n">—</td><td class="n">—</td><td class="n">no salió</td><td class="n">—</td></tr>
+      <tr><td><b>Total</b></td><td></td><td class="n"><b>$188.232</b></td><td class="n"><b>15.630</b></td><td class="n"><b>12.338</b></td><td class="n"><b>38 chats · 587 visitas</b></td><td></td></tr>
+    </tbody>
+  </table>
+  <p class="nota">Fuentes: Administrador de anuncios (consulta del 3 dic por la tarde, por eso el gasto supera en unos $1.000 el de la tabla por etapas más abajo) y Administrador de eventos del pixel para la tienda. "Alcance" suma las personas de cada anuncio: alguien que vio dos anuncios cuenta dos veces. "Compras registradas" son eventos del pixel; se confirman contra los pedidos de la tienda.</p>
+
+  <h3 style="margin-top:30px">Productos más vistos en la tienda</h3>
+  <div class="simple" style="border-left-color:var(--naranja)">
+    <p><strong>Pendiente para el próximo corte (10 de diciembre).</strong> El pixel de Meta cuenta cuántas veces se vio una pieza (79 esta semana, 303 en total), pero no muestra cuál. Ese dato sale de Google Analytics, que estamos conectando con Esperanza. Desde el próximo informe esta sección traerá las 10 piezas más vistas, en la semana y en el acumulado.</p>
   </div>
 </section>
 
@@ -155,14 +246,156 @@ footer{border-top:1px solid var(--linea);padding-top:18px;font-size:13px;color:v
   <table class="per">
     <thead><tr><th>Etapa</th><th>Anuncio</th><th>Gasto</th><th>Resultado</th><th>Costo c/u</th></tr></thead>
     <tbody>
-      <tr><td>18 – 30 nov</td><td>C2 · Video → tienda en línea</td><td class="n">$41.082</td><td class="n">587 visitas a la tienda</td><td class="n">$70</td></tr>
-      <tr><td>18 – 30 nov</td><td>C1 · Video → WhatsApp</td><td class="n">$72.873</td><td class="n">19 conversaciones</td><td class="n">$3.835</td></tr>
+      <tr><td>18 – 26 nov</td><td>C2 · Video → tienda en línea</td><td class="n">$41.082</td><td class="n">587 visitas a la tienda</td><td class="n">$70</td></tr>
+      <tr><td>18 – 26 nov</td><td>C1 · Video → WhatsApp</td><td class="n">$72.888</td><td class="n">19 conversaciones</td><td class="n">$3.836</td></tr>
+      <tr><td>27 – 30 nov</td><td>Pausa: todo apagado</td><td class="n">$0</td><td class="n">—</td><td class="n">—</td></tr>
       <tr><td>1 – 3 dic</td><td>C1 · Video → WhatsApp</td><td class="n">$68.975</td><td class="n">17 conversaciones</td><td class="n">$4.057</td></tr>
       <tr><td>1 – 3 dic</td><td>C1 · Carrusel con precios → WhatsApp</td><td class="n">$4.256</td><td class="n">2 conversaciones</td><td class="n">$2.128</td></tr>
       <tr><td><b>Total</b></td><td></td><td class="n"><b>$187.186</b></td><td class="n"><b>38 chats · 587 visitas</b></td><td></td></tr>
     </tbody>
   </table>
-  <p class="nota">Fuente: Administrador de anuncios de Meta, cuenta CP Artify, consultado el 3 dic 2026. C1 acumula 5.549 personas alcanzadas y C2 6.718. El carrusel lleva muy pocos días y muy poco gasto: el costo de $2.128 es una primera señal, no un resultado definitivo.</p>
+  <p class="nota">Fuente: Administrador de anuncios de Meta, cuenta CP Artify, consultado el 3 dic 2026. C1 acumula 5.549 personas alcanzadas y C2 6.718. El carrusel lleva muy pocos días y muy poco gasto: el costo de $2.128 es una primera señal, no un resultado definitivo. Las cifras por anuncio y por campaña pueden diferir unos pesos porque Meta actualiza los datos durante el día.</p>
+</section>
+
+<section>
+  <h2>Los números <em>en detalle</em></h2>
+  <p>Para quien quiera mirar más a fondo. Todas las cifras son del Administrador de anuncios de Meta (cuenta CP Artify), consultado el 3 de diciembre.</p>
+
+  <h3 style="margin-top:22px">Rendimiento por anuncio</h3>
+  <table class="per det">
+    <thead><tr><th>Etapa</th><th>Anuncio</th><th>Gasto</th><th>Impresiones</th><th>Alcance</th><th>Frec.</th><th>CPM</th><th>Clics enlace</th><th>CTR enlace</th><th>CPC enlace</th><th>Clics (todos)</th><th>CTR (todos)</th><th>Resultados</th><th>Costo c/u</th></tr></thead>
+    <tbody>
+      <tr><td>18–26 nov</td><td>C2 · Video → tienda</td><td class="n">$41.082</td><td class="n">8.193</td><td class="n">6.718</td><td class="n">1,22</td><td class="n">$5.014</td><td class="n">752</td><td class="n">9,18 %</td><td class="n">$55</td><td class="n">955</td><td class="n">11,66 %</td><td class="n">587 visitas</td><td class="n">$70</td></tr>
+      <tr><td>18–26 nov</td><td>C1 · Video → WhatsApp</td><td class="n">$72.888</td><td class="n">≈4.090</td><td class="n">3.184</td><td class="n">1,28</td><td class="n">$17.821</td><td class="n">58</td><td class="n">1,42 %</td><td class="n">$1.257</td><td class="n">421</td><td class="n">10,29 %</td><td class="n">19 chats</td><td class="n">$3.836</td></tr>
+      <tr><td>1–3 dic</td><td>C1 · Video → WhatsApp</td><td class="n">$68.975</td><td class="n">2.824</td><td class="n">2.336</td><td class="n">1,21</td><td class="n">$24.425</td><td class="n">42</td><td class="n">1,49 %</td><td class="n">$1.642</td><td class="n">225</td><td class="n">7,97 %</td><td class="n">17 chats</td><td class="n">$4.057</td></tr>
+      <tr><td>1–3 dic</td><td>C1 · Carrusel con precios</td><td class="n">$4.256</td><td class="n">477</td><td class="n">407</td><td class="n">1,17</td><td class="n">$8.922</td><td class="n">6</td><td class="n">1,26 %</td><td class="n">$709</td><td class="n">8</td><td class="n">1,68 %</td><td class="n">2 chats</td><td class="n">$2.128</td></tr>
+      <tr><td>18 nov–3 dic</td><td>C3 · Remarketing</td><td class="n">$0</td><td class="n">—</td><td class="n">—</td><td class="n">—</td><td class="n">—</td><td class="n">—</td><td class="n">—</td><td class="n">—</td><td class="n">—</td><td class="n">—</td><td class="n">no salió</td><td class="n">—</td></tr>
+    </tbody>
+  </table>
+  <p class="nota">CPM = costo por mil veces que se muestra el anuncio. CTR = de cada 100 personas que lo ven, cuántas hacen clic. "Clics (todos)" incluye tocar el video, el perfil o "ver más"; "clics en el enlace" son solo los que van al botón. ≈ Impresiones calculadas con gasto ÷ CPM. Desde el 1 de diciembre el CPM del video subió de $17.821 a $24.425: mostrar el anuncio cuesta más en temporada navideña, por eso cada chat del video salió un poco más caro.</p>
+
+  <h3 style="margin-top:30px">Cómo reaccionó la gente a los anuncios</h3>
+  <table class="per">
+    <thead><tr><th>Etapa</th><th>Anuncio</th><th>Interacciones</th><th>Reacciones</th><th>Comentarios</th><th>Guardados</th><th>Compartidos</th><th>Nuevos seguidores IG</th></tr></thead>
+    <tbody>
+      <tr><td>18–26 nov</td><td>C1 · Video → WhatsApp</td><td class="n">2.252</td><td class="n">146</td><td class="n">17</td><td class="n">3</td><td class="n">9</td><td class="n">9</td></tr>
+      <tr><td>18–26 nov</td><td>C2 · Video → tienda</td><td class="n">5.060</td><td class="n">69</td><td class="n">5</td><td class="n">—</td><td class="n">5</td><td class="n">—</td></tr>
+      <tr><td>1–3 dic</td><td>C1 · Video → WhatsApp</td><td class="n">1.523</td><td class="n">107</td><td class="n">7</td><td class="n">4</td><td class="n">2</td><td class="n">7</td></tr>
+      <tr><td>1–3 dic</td><td>C1 · Carrusel con precios</td><td class="n">6</td><td class="n">—</td><td class="n">—</td><td class="n">—</td><td class="n">—</td><td class="n">1</td></tr>
+      <tr><td><b>Total</b></td><td></td><td class="n"><b>8.841</b></td><td class="n"><b>322</b></td><td class="n"><b>29</b></td><td class="n"><b>7</b></td><td class="n"><b>16</b></td><td class="n"><b>17</b></td></tr>
+    </tbody>
+  </table>
+  <p class="nota">"Interacciones" suma reproducciones, clics, reacciones, comentarios y compartidos. En Facebook, la publicación del anuncio de WhatsApp ya tiene 188 reacciones, 24 comentarios y 13 compartidos (el 26 de noviembre eran 134, 16 y 9).</p>
+
+  <h3 style="margin-top:30px">¿Ven el video hasta el final?</h3>
+  <p><b>Acumulado</b> del video "Me olvidé de vivir" (las dos versiones, 18 nov – 3 dic). Desde el próximo corte lo mostramos también por semana.</p>
+  <div class="embudo">
+    <div class="paso"><span>Lo vieron 3 segundos</span><div class="barra"><i style="width:100%"></i></div><b>7.602</b></div>
+    <div class="paso"><span>Llegaron al 25 %</span><div class="barra"><i style="width:55%"></i></div><b>4.196</b></div>
+    <div class="paso"><span>Llegaron a la mitad</span><div class="barra"><i style="width:42%"></i></div><b>3.160</b></div>
+    <div class="paso"><span>Vieron 15 segundos o más</span><div class="barra"><i style="width:49%"></i></div><b>3.735</b></div>
+    <div class="paso"><span>Llegaron al 75 %</span><div class="barra"><i style="width:30%"></i></div><b>2.268</b></div>
+    <div class="paso rojo"><span>Lo vieron completo</span><div class="barra"><i style="width:17%"></i></div><b>1.308</b></div>
+  </div>
+  <p class="nota">Tasa de captura (cuántos se quedan después de los primeros segundos): 48,6 % en la versión WhatsApp y 51,6 % en la versión tienda; por encima de lo habitual para un video de un minuto. Costo por persona que lo ve 15 segundos o más: $89 (WhatsApp) y $19 (tienda). Más de 1.300 personas escucharon la historia de Esperanza completa.</p>
+
+  <h3 style="margin-top:30px">¿Quién escribe por WhatsApp? <span class="nota" style="font-family:Manrope">(1 – 3 dic, 19 conversaciones)</span></h3>
+  <div class="duo">
+    <div>
+      <p><b>Por edad</b></p>
+      <div class="embudo">
+        <div class="paso"><span>55 – 64 años · $2.543 c/u</span><div class="barra"><i style="width:100%"></i></div><b>9</b></div>
+        <div class="paso"><span>65 años o más · $6.435 c/u</span><div class="barra"><i style="width:44%"></i></div><b>4</b></div>
+        <div class="paso"><span>45 – 54 años · $4.360 c/u</span><div class="barra"><i style="width:33%"></i></div><b>3</b></div>
+        <div class="paso"><span>35 – 44 años</span><div class="barra"><i style="width:11%"></i></div><b>1</b></div>
+        <div class="paso"><span>25 – 34 años</span><div class="barra"><i style="width:11%"></i></div><b>1</b></div>
+        <div class="paso"><span>18 – 24 años</span><div class="barra"><i style="width:11%"></i></div><b>1</b></div>
+      </div>
+    </div>
+    <div>
+      <p><b>Por sexo y por red</b></p>
+      <div class="embudo">
+        <div class="paso"><span>Mujeres · $4.110 c/u</span><div class="barra"><i style="width:100%"></i></div><b>14</b></div>
+        <div class="paso"><span>Hombres · $2.900 c/u</span><div class="barra"><i style="width:36%"></i></div><b>5</b></div>
+        <div class="paso"><span>Facebook · $2.826 c/u</span><div class="barra"><i style="width:100%"></i></div><b>14</b></div>
+        <div class="paso rojo"><span>Instagram · $6.714 c/u</span><div class="barra"><i style="width:36%"></i></div><b>5</b></div>
+      </div>
+    </div>
+  </div>
+  <div class="simple">
+    <p><strong>Qué nos dice:</strong> quien escribe es sobre todo <strong>una mujer de 55 a 64 años que ve el anuncio en Facebook</strong>: casi la mitad de los chats salen de esa edad y al costo más bajo. Instagram cuesta más del doble por conversación ($6.714 frente a $2.826). En Facebook, el feed trae 9 chats ($2.928 c/u), los Reels 3 ($3.011) y las historias 2 ($1.794); en Instagram, el feed trae 2 ($10.087 c/u).</p>
+  </div>
+  <table class="per" style="margin-top:16px">
+    <thead><tr><th>Edad</th><th>Gasto</th><th>Impresiones</th><th>Alcance</th><th>Chats</th><th>Costo c/u</th></tr></thead>
+    <tbody>
+      <tr><td>18 – 24</td><td class="n">$779</td><td class="n">59</td><td class="n">47</td><td class="n">1</td><td class="n">$779</td></tr>
+      <tr><td>25 – 34</td><td class="n">$6.844</td><td class="n">237</td><td class="n">177</td><td class="n">1</td><td class="n">$6.844</td></tr>
+      <tr><td>35 – 44</td><td class="n">$4.332</td><td class="n">281</td><td class="n">230</td><td class="n">1</td><td class="n">$4.332</td></tr>
+      <tr><td>45 – 54</td><td class="n">$13.079</td><td class="n">534</td><td class="n">434</td><td class="n">3</td><td class="n">$4.360</td></tr>
+      <tr><td>55 – 64</td><td class="n">$22.886</td><td class="n">1.106</td><td class="n">915</td><td class="n">9</td><td class="n">$2.543</td></tr>
+      <tr><td>65 +</td><td class="n">$25.740</td><td class="n">1.116</td><td class="n">917</td><td class="n">4</td><td class="n">$6.435</td></tr>
+    </tbody>
+  </table>
+  <p class="nota">El público configurado es de 35 a 64 años; Meta lo amplía sola cuando encuentra personas parecidas (por eso aparecen chats de 18 a 34 y de 65+). Los grupos con 1 chat son demasiado pequeños para sacar conclusiones.</p>
+
+  <h3 style="margin-top:30px">¿Dónde se muestra? <span class="nota" style="font-family:Manrope">(gasto del 1 al 3 dic)</span></h3>
+  <table class="per">
+    <thead><tr><th>Región</th><th>Gasto</th><th>% del total</th></tr></thead>
+    <tbody>
+      <tr><td>Bogotá</td><td class="n">$37.515</td><td class="n">51 %</td></tr>
+      <tr><td>Valle del Cauca</td><td class="n">$12.845</td><td class="n">17 %</td></tr>
+      <tr><td>Antioquia</td><td class="n">$10.648</td><td class="n">14 %</td></tr>
+      <tr><td>Atlántico</td><td class="n">$4.928</td><td class="n">7 %</td></tr>
+      <tr><td>Cundinamarca (incluye Cajicá)</td><td class="n">$3.957</td><td class="n">5 %</td></tr>
+      <tr><td>Santander</td><td class="n">$3.811</td><td class="n">5 %</td></tr>
+    </tbody>
+  </table>
+  <p class="nota">Meta no informa cuántos chats salen de cada región en este tipo de campaña; por eso conviene que Esperanza anote de qué ciudad le escribe cada persona.</p>
+
+  <h3 style="margin-top:30px">Ritmo de gasto</h3>
+  <div class="embudo">
+    <div class="paso"><span>25 nov · 1 chat</span><div class="barra"><i style="width:24%"></i></div><b>$10.343</b></div>
+    <div class="paso"><span>26 nov · 2 chats</span><div class="barra"><i style="width:27%"></i></div><b>$11.377</b></div>
+    <div class="paso rojo"><span>27 – 30 nov · pausa</span><div class="barra"><i style="width:0%"></i></div><b>$0</b></div>
+    <div class="paso"><span>1 dic · 4 chats (desde la tarde)</span><div class="barra"><i style="width:22%"></i></div><b>$9.433</b></div>
+    <div class="paso"><span>2 dic · 7 chats</span><div class="barra"><i style="width:100%"></i></div><b>$42.238</b></div>
+    <div class="paso"><span>3 dic · 8 chats (día en curso)</span><div class="barra"><i style="width:53%"></i></div><b>$22.183</b></div>
+  </div>
+  <div class="simple">
+    <p><strong>Para cerrar en $600.000 el 15 de diciembre</strong> hay que invertir unos <strong>$34.300 diarios</strong> durante 12 días ($411.768 ÷ 12). El presupuesto está configurado como total de la campaña con fecha de cierre, así que Meta reparte el gasto sola: el 2 de diciembre gastó $42.238 y el 3 ya va en $22.183. Vamos al ritmo esperado; lo vigilamos a diario para no pasarnos.</p>
+  </div>
+  <p class="nota">Valores de la campaña C1 (WhatsApp). La campaña de la tienda (C2) gastó $6.188 el 25 nov y $6.112 el 26 nov, y se apagó desde el 27.</p>
+
+  <h3 style="margin-top:30px">Lo que registra la tienda (pixel de Meta)</h3>
+  <table class="per">
+    <thead><tr><th>Paso del visitante</th><th>Esta semana<br><span class="nota">26 nov – 3 dic</span></th><th>Acumulado<br><span class="nota">18 nov – 3 dic</span></th><th>Referencia Nº 01<br><span class="nota">29 oct – 25 nov</span></th></tr></thead>
+    <tbody>
+      <tr><td>Páginas vistas</td><td class="n">460</td><td class="n">2.200</td><td class="n">3.400</td></tr>
+      <tr><td>Vieron una pieza</td><td class="n">79</td><td class="n">303</td><td class="n">722</td></tr>
+      <tr><td>Agregaron al carrito</td><td class="n">53</td><td class="n">59</td><td class="n">37</td></tr>
+      <tr><td>Llegaron a pagar</td><td class="n">8</td><td class="n">10</td><td class="n">17</td></tr>
+      <tr><td><b>Compraron</b></td><td class="n"><b>3</b></td><td class="n">3</td><td class="n">1</td></tr>
+    </tbody>
+  </table>
+  <div class="simple">
+    <p><strong>Novedad:</strong> el pixel registró <strong>3 compras esta semana</strong> (las únicas desde que arrancaron los anuncios); la última llegó unas 17 horas antes de este corte. Coincide con la compra desde Estados Unidos que nos contó Esperanza (primero la tarjeta fue rechazada por ser pago internacional, luego pasó). Los 53 "agregar al carrito" de esta semana (casi todos los del período) probablemente incluyen esos intentos repetidos. Confirmamos en el sistema de pedidos cuántas compras reales son. Las visitas a la tienda bajaron (460 páginas vistas esta semana frente a 2.200 en total) porque desde el 27 de noviembre ningún anuncio lleva a la página: todo va a WhatsApp.</p>
+  </div>
+
+  <h3 style="margin-top:30px">Facebook e Instagram, sin contar los anuncios por separado</h3>
+  <table class="per">
+    <thead><tr><th>Red</th><th>Métrica (acumulado del mes, 3 nov – 2 dic)</th><th>Valor</th></tr></thead>
+    <tbody>
+      <tr><td>Facebook</td><td>Visualizaciones · personas que vieron algo</td><td class="n">14.900 · 10.000</td></tr>
+      <tr><td>Facebook</td><td>Interacciones con el contenido</td><td class="n">295</td></tr>
+      <tr><td>Facebook</td><td>Clics en enlaces · visitas a la página</td><td class="n">801 · 141</td></tr>
+      <tr><td>Facebook</td><td>Seguidores nuevos</td><td class="n">7</td></tr>
+      <tr><td>Instagram</td><td>Visualizaciones · alcance</td><td class="n">2.800 · 1.500</td></tr>
+      <tr><td>Instagram</td><td>Interacciones con el contenido</td><td class="n">105</td></tr>
+      <tr><td>Instagram</td><td>Clics en enlaces · visitas al perfil</td><td class="n">44 · 60</td></tr>
+      <tr><td>Instagram</td><td>Seguidores (26 nov → 3 dic)</td><td class="n">22 → 31</td></tr>
+    </tbody>
+  </table>
+  <p class="nota">Fuente: Estadísticas de Meta Business Suite (incluye lo que generan los anuncios). Instagram mostrará datos de edad y ciudad de los seguidores cuando la cuenta llegue a 100. Comentarios nuevos desde el 26 nov: siguen siendo de cariño y bendiciones ("Los tiempos de Dios son perfectos"); hay un comentario reciente que cuestiona el mensaje del anuncio sobre el cuidado de los padres: lo revisamos con Esperanza antes de responder.</p>
 </section>
 
 <section>
@@ -235,7 +468,7 @@ footer{border-top:1px solid var(--linea);padding-top:18px;font-size:13px;color:v
   </table>
 </section>
 
-<footer>We Rock · Informe de campañas Meta Ads Nº 02 · Esperanza Arcila · Corte 3 de diciembre de 2026 · Datos: Administrador de anuncios de Meta (cuenta CP Artify) e Instagram @esperanza_arcila_arte. Informe anterior: <a href="../2026-11-26/">26 de noviembre</a>.</footer>
+<footer>We Rock · Informe de campañas Meta Ads Nº 02 · Esperanza Arcila · Corte 3 de diciembre de 2026 · Datos: Administrador de anuncios de Meta (cuenta CP Artify), Administrador de eventos (pixel), Meta Business Suite e Instagram @esperanza_arcila_arte. Cortes semanales: bloque "esta semana" + bloque "acumulado desde el 18 nov". Datos crudos en <a href="https://github.com/Werockagencia/esperanza-arcila-reportes/tree/main/data">data/</a>. Próximo corte: 10 de diciembre. Informe anterior: <a href="../2026-11-26/">26 de noviembre</a>.</footer>
 </div>
 </body>
 </html>

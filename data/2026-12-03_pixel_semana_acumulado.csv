@@ -1,0 +1,6 @@
+evento,semana_26nov_3dic,acumulado_18nov_3dic,referencia_n01_29oct_25nov,nota
+PageView,460,2200,3400,Administrador de eventos (pixel + API de conversiones) consultado 3 dic
+ViewContent,79,303,722,sin desglose por producto en Events Manager; pendiente Google Analytics
+AddToCart,53,59,37,
+InitiateCheckout,8,10,17,
+Purchase,3,3,1,eventos via API de conversiones; confirmar contra pedidos WooCommerce

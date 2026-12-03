@@ -1,0 +1,6 @@
+evento,total_5nov_2dic_28d,total_27nov_3dic_7d,nota
+PageView,3600,219,
+ViewContent,731,47,
+AddToCart,90,52,
+InitiateCheckout,25,7,
+Purchase,4,3,"via API de conversiones; ultimo recibido ~17 h antes del corte (coincide con la compra desde EE. UU. que conto Esperanza)"

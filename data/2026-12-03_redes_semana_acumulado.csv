@@ -1,0 +1,10 @@
+bloque,metrica,valor,fuente
+semana,seguidores_ig_nuevos,9 (22->31),Instagram
+semana,comentarios_nuevos_post_C1_fb,8 (16->24),Facebook post del anuncio C1
+semana,reacciones_nuevas_post_C1_fb,54 (134->188),Facebook post del anuncio C1
+acumulado,seguidores_ig,31,Instagram
+acumulado,post_C1_fb_reacciones_comentarios_compartidos,188/24/13,Facebook
+acumulado,interacciones_anuncios_total,8841,Ads Manager
+acumulado,comentarios_anuncios_total,29,Ads Manager
+mes_3nov_2dic,fb_visualizaciones/espectadores/interacciones/clics_enlace/visitas/seguidores_nuevos,14900/10000/295/801/141/7,Business Suite
+mes_3nov_2dic,ig_visualizaciones/alcance/interacciones/clics_enlace/visitas_perfil,2800/1500/105/44/60,Business Suite
