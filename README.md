@@ -14,9 +14,10 @@ Pauta: **$600.000**, 18 nov – 18 dic 2026, cuenta publicitaria CP Artify.
 |---|---|---|
 | 26 nov 2026 | 18 – 25 nov (primera semana) | `reportes/2026-11-26/` |
 | 3 dic 2026 | Semana 26 nov – 3 dic + acumulado 18 nov – 3 dic (todo a WhatsApp desde el 1 dic) | `reportes/2026-12-03/` |
+| 10 dic 2026 | Semana 4 – 10 dic + acumulado 18 nov – 10 dic (C5 personas, C4 empresas, C3 remarketing; 2 ventas web) | `reportes/2026-12-10/` |
 
 ## Proceso de cada corte (semanal)
-Desde el 3 dic 2026 los comités con Esperanza son **semanales**. Próximo corte: **10 dic 2026** (luego 17 dic, cierre).
+Desde el 3 dic 2026 los comités con Esperanza son **semanales**. Próximo corte: **17 dic 2026** (cierre).
 
 **Estructura fija del informe** (plantilla: `reportes/2026-12-03/index.html`, sección `#semana-acumulado`):
 - **Bloque 1 · Esta semana:** los 7 días desde el comité anterior (ej. corte 10 dic = 4 – 10 dic).

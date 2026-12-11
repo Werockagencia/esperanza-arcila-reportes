@@ -1,0 +1,358 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Informe de campañas · Esperanza Arcila · 10 dic 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--crema:#FBF6EE;--papel:#fff;--tinta:#2B1D17;--suave:#6b5a50;--linea:#e7dccd;--vino:#5C1F2E;--teal:#1FA898;--rosa:#E8418A;--naranja:#F06A1E;--morado:#7A3E9A}
+*{box-sizing:border-box}
+body{margin:0;background:var(--crema);color:var(--tinta);font:16px/1.6 Manrope,system-ui,sans-serif}
+.wrap{max-width:980px;margin:0 auto;padding:40px 20px 80px}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.15;margin:0}
+h1{font-size:clamp(34px,6vw,56px);letter-spacing:-.01em}
+h1 em,h2 em{font-style:italic;font-weight:400;color:var(--vino)}
+h2{font-size:30px;margin-bottom:14px}
+h3{font-size:20px;margin-bottom:6px}
+.kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--suave);font-weight:700}
+header{border-bottom:2px solid var(--tinta);padding-bottom:24px;margin-bottom:36px}
+header .meta{display:flex;flex-wrap:wrap;gap:8px 28px;margin-top:16px;color:var(--suave);font-size:14px}
+section{margin:0 0 52px;break-inside:avoid}
+.lead{font-size:19px;max-width:760px}
+.simple{background:var(--papel);border-left:6px solid var(--teal);padding:22px 26px;border-radius:4px;margin:22px 0}
+.simple p{margin:.4em 0}
+.simple strong{color:var(--vino)}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:20px}
+.kpi{background:var(--papel);border:1px solid var(--linea);border-radius:6px;padding:18px}
+.kpi b{display:block;font-family:Fraunces,serif;font-size:34px;font-weight:600;line-height:1.1}
+.kpi span{font-size:13px;color:var(--suave)}
+.kpi.ok b{color:var(--teal)} .kpi.alerta b{color:var(--naranja)} .kpi.cero b{color:var(--rosa)}
+table{width:100%;border-collapse:collapse;background:var(--papel);border:1px solid var(--linea);font-size:15px}
+th,td{padding:11px 14px;text-align:right;border-bottom:1px solid var(--linea)}
+th:first-child,td:first-child{text-align:left}
+th{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--suave);font-weight:700;background:#fdfaf5}
+td.n{font-variant-numeric:tabular-nums}
+.camp{display:grid;grid-template-columns:150px 1fr;gap:22px;background:var(--papel);border:1px solid var(--linea);border-radius:6px;padding:20px;margin-bottom:16px}
+.camp img{width:150px;border-radius:4px;display:block}
+.tag{display:inline-block;font-size:12px;font-weight:700;padding:3px 10px;border-radius:99px;margin-left:8px;vertical-align:middle}
+.tag.ok{background:#dff4f1;color:#0f6f64}.tag.mal{background:#fde7d9;color:#a8430c}.tag.prog{background:#efe6f5;color:var(--morado)}
+.mini{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:12px}
+.mini div{background:var(--crema);border-radius:4px;padding:10px 12px}
+.mini b{display:block;font-size:20px;font-family:Fraunces,serif}
+.mini span{font-size:12px;color:var(--suave)}
+.embudo{display:flex;flex-direction:column;gap:8px;margin-top:16px}
+.paso{display:grid;grid-template-columns:220px 1fr 90px;align-items:center;gap:14px}
+.barra{height:26px;background:var(--linea);border-radius:3px;overflow:hidden}
+.barra i{display:block;height:100%;background:var(--teal)}
+.paso.rojo .barra i{background:var(--rosa)}
+.paso b{text-align:right;font-variant-numeric:tabular-nums}
+.ig{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin-top:16px}
+.ig figure{margin:0;font-size:12px;color:var(--suave)}
+.ig img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:3px;display:block}
+.ig .falta img{opacity:.35;filter:grayscale(1)}
+.ig figcaption b{color:var(--tinta)}
+ol.recos{padding-left:0;list-style:none;counter-reset:r}
+ol.recos li{counter-increment:r;background:var(--papel);border:1px solid var(--linea);border-radius:6px;padding:18px 20px 18px 70px;position:relative;margin-bottom:12px}
+ol.recos li::before{content:counter(r);position:absolute;left:20px;top:14px;font-family:Fraunces,serif;font-size:34px;color:var(--vino)}
+.nota{font-size:13px;color:var(--suave)}
+footer{border-top:1px solid var(--linea);padding-top:18px;font-size:13px;color:var(--suave)}
+@media (max-width:720px){.kpis{grid-template-columns:repeat(2,1fr)}.camp{grid-template-columns:1fr}.ig{grid-template-columns:repeat(3,1fr)}.paso{grid-template-columns:120px 1fr 60px}table{font-size:13px}th,td{padding:8px}}
+@media print{body{background:#fff}.wrap{padding:0 10mm}section{margin-bottom:28px}.kpi,.camp,table,.simple,ol.recos li{border-color:#ddd}}
+.tl{list-style:none;padding:0;margin:18px 0 0;border-left:3px solid var(--linea)}
+.tl li{position:relative;padding:0 0 16px 24px}
+.tl li::before{content:"";position:absolute;left:-8px;top:6px;width:13px;height:13px;border-radius:50%;background:var(--papel);border:3px solid var(--teal)}
+.tl li.hoy::before{background:var(--rosa);border-color:var(--rosa)}
+.tl li.meta::before{background:var(--vino);border-color:var(--vino)}
+.tl li>b:first-child{display:block;font-family:Fraunces,serif;font-size:18px}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px}
+.duo .camp{grid-template-columns:120px 1fr;margin:0}
+.duo .camp img{width:120px}
+.cat{display:grid;grid-template-columns:1.25fr 1fr;gap:24px;align-items:center}
+.cat img{width:100%;border-radius:6px;border:1px solid var(--linea)}
+.guion{background:#e7f6f3;border-radius:10px 10px 10px 2px;padding:14px 18px;margin:10px 0;max-width:560px;font-size:16px}
+.guion small{display:block;color:var(--suave);font-size:12px;margin-bottom:4px}
+.llenar td:last-child{min-width:140px;border-left:1px dashed var(--linea)}
+.ig{grid-template-columns:repeat(9,1fr)}
+.ig figure.prog img{outline:3px solid var(--morado);outline-offset:-3px}
+.per td:nth-child(2),.per th:nth-child(2){text-align:left}
+.per td:nth-child(2),.per th:nth-child(2){text-align:left}
+.bloques{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px}
+.bloque{background:var(--papel);border:1px solid var(--linea);border-radius:6px;padding:20px;border-top:6px solid var(--teal)}
+.bloque.acu{border-top-color:var(--vino)}
+.bq-tit{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:12px}
+.bq-tit span{font-family:Fraunces,serif;font-size:22px;font-weight:600}
+.bq-tit small{color:var(--suave);font-size:13px}
+.bq-kpis{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:14px}
+.bq-kpis div{background:var(--crema);border-radius:4px;padding:10px 12px}
+.bq-kpis b{display:block;font-family:Fraunces,serif;font-size:24px;line-height:1.1}
+.bloque.sem .bq-kpis b{color:#0f6f64}.bloque.acu .bq-kpis b{color:var(--vino)}
+.bq-kpis span{font-size:12px;color:var(--suave)}
+.bq-t{border:0;font-size:14px}.bq-t td{padding:7px 4px}
+@media (max-width:720px){.bloques{grid-template-columns:1fr}.bq-t{display:table}}
+.btn{display:inline-block;background:var(--vino);color:#fff;text-decoration:none;padding:10px 18px;border-radius:99px;font-weight:700;font-size:14px}
+@media (max-width:720px){table{display:block;overflow-x:auto}.duo .camp{grid-template-columns:1fr}.duo,.cat{grid-template-columns:1fr}.ig{grid-template-columns:repeat(3,1fr)}}
+table.det{display:block;overflow-x:auto;font-size:13px}table.det th,table.det td{padding:8px 9px;white-space:nowrap}
+</style>
+<style>
+.kpi.venta{border:2px solid var(--teal)}
+.alerta-box{background:#fff4ec;border-left:6px solid var(--naranja);padding:22px 26px;border-radius:4px;margin:22px 0}
+.alerta-box p{margin:.4em 0}.alerta-box strong{color:#a8430c}
+.pend{background:#f6f1f8;border-left:6px solid var(--morado);padding:16px 22px;border-radius:4px;margin:18px 0;font-size:15px}
+.pend b{color:var(--morado)}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="kicker">Esperanza Arcila · Arte que transforma · Informe de campañas Nº 03</div>
+  <h1>¡Llegaron las primeras ventas! <em>y las dos fueron por la página</em></h1>
+  <div class="meta">
+    <span><b>Corte:</b> 10 de diciembre de 2026</span>
+    <span><b>Esta semana:</b> 4 – 10 dic · <b>Acumulado:</b> 18 nov – 10 dic</span>
+    <span><b>Pauta:</b> cierre el 12 dic a medianoche</span>
+    <span><b>Preparado por:</b> We Rock</span>
+  </div>
+</header>
+
+<section>
+  <h2>Qué pasó <em>y cuándo</em></h2>
+  <ul class="tl">
+    <li><b>18 de noviembre</b>Arrancan los anuncios: uno a WhatsApp (C1) y otro a la tienda en línea (C2).</li>
+    <li><b>1 – 3 de diciembre · Informe Nº 02</b>Todo pasa a WhatsApp con el catálogo de Navidad y el carrusel con precios.</li>
+    <li><b>2 de diciembre · primera venta por la página</b>Una compradora desde Estados Unidos pagó un pedido para entregar en Bogotá: <b>3 libretas, un León y una Sirena</b>.</li>
+    <li><b>4 de diciembre · anuncios nuevos</b>Se apaga C1 y salen dos campañas con el video de Navidad "Su sueño": <b>C5 para personas</b> (mujeres de 45 años o más con gusto por el arte) y <b>C4 para empresas pequeñas</b> (regalos de fin de año para su equipo). Sigue el remarketing a quienes dejaron un carrito (C3).</li>
+    <li><b>5 de diciembre · segunda venta por la página</b>Llegó desde Google: un <b>León</b> para regalo, con entrega en Bogotá.</li>
+    <li><b>6 de diciembre</b>Se arregló el enlace de la biografía de Instagram (el servicio viejo había vencido). Ahora lleva directo a la tienda.</li>
+    <li><b>7 de diciembre</b>Wompi le confirmó a Esperanza <b>2 pagos aprobados por $648.000</b> y un bono de $50.000.</li>
+    <li><b>9 de diciembre</b>Termina la campaña de empresas (C4).</li>
+    <li class="hoy"><b>10 de diciembre · hoy</b>Tercer corte de resultados.</li>
+    <li class="meta"><b>12 y 16 de diciembre</b>Terminan los anuncios (12, a medianoche) y se cierran los pedidos de Navidad (16).</li>
+  </ul>
+</section>
+
+<section>
+  <h2>En pocas palabras</h2>
+  <div class="simple">
+    <p><strong>Ya hay ventas: dos pedidos pagados por la página, por unos $646.000.</strong> Las dos personas compraron solas en esperanzaarcila.com, pagaron con Wompi y también pagaron el envío.</p>
+    <p>Esta semana escribieron <strong>59 personas por WhatsApp</strong> (99 en total desde el 18 de noviembre). Cada conversación costó más que antes, unos <strong>$5.800</strong>, porque ahora le mostramos los anuncios a un público más exigente: mujeres mayores de 45 años con gusto por el arte.</p>
+    <p>Lo que más nos enseñó la semana: <strong>la gente prefiere comprar en la página</strong>. El catálogo en PDF pesa mucho y a varias personas no les abre en el celular, así que Esperanza las mandó a la página. Funcionó.</p>
+  </div>
+  <div class="kpis">
+    <div class="kpi ok venta"><b>2</b><span>ventas pagadas por la página web</span></div>
+    <div class="kpi ok"><b>$646.000</b><span>vendidos por la página (Wompi reporta $648.000)</span></div>
+    <div class="kpi"><b>$538.797</b><span>invertidos en anuncios desde el 18 nov</span></div>
+    <div class="kpi ok"><b>1,2×</b><span>lo vendido por la página ya supera lo invertido en anuncios</span></div>
+  </div>
+</section>
+
+<section>
+  <h2>Algo importante <em>que arreglamos ya</em></h2>
+  <div class="alerta-box">
+    <p><strong>Las dos ventas están pagadas, pero la tienda las marcó como "canceladas".</strong></p>
+    <p>Cuando alguien paga, Wompi debe avisarle a la tienda automáticamente. Ese aviso no está llegando: la tienda se queda esperando el pago, y a la hora cancela el pedido sola. Por eso los pedidos aparecen cancelados aunque la plata sí entró.</p>
+    <p>Esto también explica por qué el pixel de Meta y Google Analytics <strong>no registraron ninguna compra</strong>: para ellos las ventas no existieron, y por eso no pueden aprender a buscar más compradores parecidos.</p>
+    <p><strong>Cómo se arregla:</strong></p>
+    <p>1. En el panel de Wompi (comercios.wompi.co → Desarrolladores) hay que pegar esta dirección en "URL de eventos": <b>https://esperanzaarcila.com/?wc-api=wc_wompi</b>. Lo hacemos juntos en la reunión, con el acceso de Esperanza.</p>
+    <p>2. We Rock ajusta la tienda para que no cancele sola los pedidos que esperan pago.</p>
+    <p>3. Registramos a mano estas dos ventas como pagadas, para que queden en las cuentas de la tienda.</p>
+  </div>
+</section>
+
+<section id="semana-acumulado">
+  <h2>Esta semana <em>y todo lo acumulado</em></h2>
+  <p class="lead">Como siempre, dos bloques: <b>los 7 días desde la reunión anterior</b> y <b>la suma de todo desde el 18 de noviembre</b>.</p>
+  <div class="bloques">
+    <div class="bloque sem">
+      <div class="bq-tit"><span>1 · Esta semana</span><small>4 – 10 dic</small></div>
+      <div class="bq-kpis">
+        <div><b>59</b><span>conversaciones por WhatsApp</span></div>
+        <div><b>$339.667</b><span>invertidos</span></div>
+        <div><b>1</b><span>venta por la página (5 dic, $163.000)</span></div>
+        <div><b>27.775</b><span>veces que se mostraron los anuncios</span></div>
+      </div>
+      <table class="bq-t">
+        <tr><td>Personas alcanzadas (suma por campaña)</td><td class="n">19.134</td></tr>
+        <tr><td>Costo promedio por conversación</td><td class="n">$5.755</td></tr>
+        <tr><td>Conversaciones de personas (C5 + C1)</td><td class="n">43</td></tr>
+        <tr><td>Conversaciones de empresas (C4)</td><td class="n">16</td></tr>
+        <tr><td>Visitas a la tienda desde anuncios</td><td class="n">— <span class="nota">(ningún anuncio lleva a la página)</span></td></tr>
+        <tr><td><b>Ventas por la página</b></td><td class="n"><b>1 · $163.000</b></td></tr>
+        <tr><td>Ventas por WhatsApp</td><td class="n">por confirmar con Esperanza</td></tr>
+      </table>
+    </div>
+    <div class="bloque acu">
+      <div class="bq-tit"><span>2 · Acumulado</span><small>18 nov – 10 dic</small></div>
+      <div class="bq-kpis">
+        <div><b>99</b><span>conversaciones por WhatsApp</span></div>
+        <div><b>$538.797</b><span>invertidos</span></div>
+        <div><b>2</b><span>ventas por la página · $646.000</span></div>
+        <div><b>43.919</b><span>veces que se mostraron los anuncios</span></div>
+      </div>
+      <table class="bq-t">
+        <tr><td>Personas alcanzadas (suma por campaña)</td><td class="n">31.469</td></tr>
+        <tr><td>Costo promedio por conversación</td><td class="n">$5.026</td></tr>
+        <tr><td>Visitas a la tienda desde anuncios</td><td class="n">587</td></tr>
+        <tr><td>Valor promedio de cada venta</td><td class="n">$323.000</td></tr>
+        <tr><td><b>Ventas por la página</b></td><td class="n"><b>2 · $646.000</b></td></tr>
+        <tr><td>Ventas por WhatsApp</td><td class="n">por confirmar con Esperanza</td></tr>
+        <tr><td>Vendido ÷ invertido (solo página)</td><td class="n">1,2×</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <h3 style="margin-top:30px">Por campaña · <em>esta semana</em> (4 – 10 dic)</h3>
+  <table class="per">
+    <thead><tr><th>Campaña</th><th>Qué hace</th><th>Gasto</th><th>Impresiones</th><th>Alcance</th><th>Resultados</th><th>Costo c/u</th></tr></thead>
+    <tbody>
+      <tr><td>C5</td><td>Video "Su sueño" → WhatsApp · personas</td><td class="n">$224.903</td><td class="n">20.891</td><td class="n">13.816</td><td class="n">38 chats</td><td class="n">$5.919</td></tr>
+      <tr><td>C4</td><td>Regalos para equipos → WhatsApp · empresas</td><td class="n">$86.847</td><td class="n">5.427</td><td class="n">4.096</td><td class="n">16 chats</td><td class="n">$5.428</td></tr>
+      <tr><td>C1</td><td>WhatsApp (apagada el 4 dic)</td><td class="n">$27.809</td><td class="n">1.453</td><td class="n">1.220</td><td class="n">5 chats</td><td class="n">$5.562</td></tr>
+      <tr><td>C3</td><td>Remarketing a quienes dejaron un carrito</td><td class="n">$108</td><td class="n">4</td><td class="n">2</td><td class="n">casi no salió</td><td class="n">—</td></tr>
+      <tr><td>C2</td><td>Tienda (apagada)</td><td class="n">$0</td><td class="n">—</td><td class="n">—</td><td class="n">—</td><td class="n">—</td></tr>
+      <tr><td><b>Total</b></td><td></td><td class="n"><b>$339.667</b></td><td class="n"><b>27.775</b></td><td class="n"><b>19.134</b></td><td class="n"><b>59 chats</b></td><td class="n"><b>$5.755</b></td></tr>
+    </tbody>
+  </table>
+
+  <h3 style="margin-top:26px">Por campaña · <em>acumulado</em> (18 nov – 10 dic)</h3>
+  <table class="per">
+    <thead><tr><th>Campaña</th><th>Qué hace</th><th>Gasto</th><th>Impresiones</th><th>Alcance</th><th>Resultados</th><th>Costo c/u</th></tr></thead>
+    <tbody>
+      <tr><td>C1</td><td>Video y carrusel con precios → WhatsApp</td><td class="n">$185.857</td><td class="n">9.404</td><td class="n">6.837</td><td class="n">45 chats</td><td class="n">$4.130</td></tr>
+      <tr><td>C2</td><td>Video → tienda en línea</td><td class="n">$41.082</td><td class="n">8.193</td><td class="n">6.718</td><td class="n">587 visitas</td><td class="n">$70</td></tr>
+      <tr><td>C5</td><td>Video "Su sueño" → WhatsApp · personas</td><td class="n">$224.903</td><td class="n">20.891</td><td class="n">13.816</td><td class="n">38 chats</td><td class="n">$5.919</td></tr>
+      <tr><td>C4</td><td>Regalos para equipos → WhatsApp · empresas</td><td class="n">$86.847</td><td class="n">5.427</td><td class="n">4.096</td><td class="n">16 chats</td><td class="n">$5.428</td></tr>
+      <tr><td>C3</td><td>Remarketing</td><td class="n">$108</td><td class="n">4</td><td class="n">2</td><td class="n">casi no salió</td><td class="n">—</td></tr>
+      <tr><td><b>Total</b></td><td></td><td class="n"><b>$538.797</b></td><td class="n"><b>43.919</b></td><td class="n"><b>31.469</b></td><td class="n"><b>99 chats · 587 visitas</b></td><td></td></tr>
+    </tbody>
+  </table>
+  <p class="nota">Fuente: Administrador de anuncios de Meta, cuenta CP Artify, consultado el 11 de diciembre por la mañana (C5 y C3 siguen activas hasta el 12 dic, así que sus cifras todavía suben). "Alcance" suma las personas de cada campaña: alguien que vio dos campañas cuenta dos veces. El acumulado de C1 ($185.857) es un poco mayor que la suma de los informes anteriores porque Meta termina de cerrar los datos de cada día al día siguiente.</p>
+</section>
+
+<section>
+  <h2>Las ventas <em>de la semana</em></h2>
+  <table class="per">
+    <thead><tr><th>Fecha</th><th>Qué compraron</th><th>Desde dónde</th><th>Entrega</th><th>Total</th></tr></thead>
+    <tbody>
+      <tr><td>2 dic</td><td>3 libretas personalizadas + León + Sirena</td><td class="n">Estados Unidos · entró directo a la página</td><td class="n">Bogotá · sin afán</td><td class="n">$483.000</td></tr>
+      <tr><td>5 dic</td><td>León (regalo)</td><td class="n">Celular · llegó buscando en Google</td><td class="n">Bogotá</td><td class="n">$163.000 <span class="nota">(incluye envío $13.000)</span></td></tr>
+      <tr><td><b>Total</b></td><td></td><td></td><td></td><td class="n"><b>$646.000</b></td></tr>
+    </tbody>
+  </table>
+  <div class="simple">
+    <p><strong>Qué nos dicen estas ventas:</strong></p>
+    <p>• <strong>El León es la pieza estrella</strong>: está en los dos pedidos. En el informe anterior ya era de las más agregadas al carrito.</p>
+    <p>• <strong>Se compra para regalar</strong>, y muchas veces lo paga una persona y lo recibe otra en otra ciudad (o desde otro país). Por eso estamos agregando en la página los datos de quien recibe, la opción "es un regalo" con mensaje para la tarjeta, y la fecha en que lo necesitan.</p>
+    <p>• <strong>La compradora de Estados Unidos lo intentó varias veces antes de lograrlo</strong> (ver informe Nº 02). Es buena noticia que haya insistido, pero hay que hacerle el camino más fácil a los siguientes.</p>
+    <p>• Una venta llegó <strong>desde Google, sin anuncios</strong>: la página ya empieza a aparecer cuando alguien busca figuras pintadas a mano.</p>
+  </div>
+  <p class="nota">Wompi reporta $648.000 aprobados y la tienda suma $646.000: hay $2.000 de diferencia que revisamos en el panel de Wompi con Esperanza. Por respeto a los clientes, este informe no muestra nombres ni datos personales.</p>
+</section>
+
+<section>
+  <h2>Los anuncios <em>de esta semana</em></h2>
+  <div class="duo">
+    <div class="camp">
+      <img src="img/c5.jpg" alt="Video de Navidad Su sueño: Esperanza cuenta su historia">
+      <div>
+        <h3>C5 · Video "Su sueño" <span class="tag prog">El que más trae</span></h3>
+        <p>La historia de Esperanza con su propia voz, para mujeres de 45 años o más a quienes les gusta el arte.</p>
+        <div class="mini" style="grid-template-columns:1fr 1fr">
+          <div><b>38</b><span>conversaciones</span></div>
+          <div><b>$5.919</b><span>costo c/u</span></div>
+        </div>
+        <p class="nota">Gastado: $224.903 · 13.816 personas alcanzadas. Meta la marca con "resultados bajos": el público es más pequeño y en diciembre mostrar anuncios es más caro.</p>
+      </div>
+    </div>
+    <div class="camp">
+      <img src="img/c4.jpg" alt="Anuncio para empresas: regalos de fin de año con el corazón">
+      <div>
+        <h3>C4 · Regalos para equipos <span class="tag ok">Más barato</span></h3>
+        <p>Para empresas pequeñas: libretas con el nombre de cada persona del equipo, de 5 a 20 piezas.</p>
+        <div class="mini" style="grid-template-columns:1fr 1fr">
+          <div><b>16</b><span>conversaciones</span></div>
+          <div><b>$5.428</b><span>costo c/u</span></div>
+        </div>
+        <p class="nota">Gastado: $86.847 · 4.096 personas alcanzadas · terminó el 9 dic. Pendiente saber con Esperanza si alguna empresa pidió cotización.</p>
+      </div>
+    </div>
+  </div>
+  <div class="simple" style="border-left-color:var(--rosa)">
+    <p><strong>Qué nos dice:</strong> cada conversación por WhatsApp pasó de costar entre $2.100 y $4.100 (informes anteriores) a cerca de $5.800 esta semana. Al mismo tiempo, <strong>las ventas que se cerraron llegaron por la página, no por WhatsApp</strong>. Por eso, para lo que viene, proponemos que los anuncios lleven otra vez a la tienda, ahora que el pago funciona y que las ventas se van a registrar bien.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Lo que todavía <em>no pudimos medir</em></h2>
+  <div class="pend">
+    <p><b>Recorrido dentro de la tienda (pixel de Meta)</b> y <b>piezas más vistas (Google Analytics)</b>: no se consultaron en este corte. Además, mientras el aviso de Wompi no funcione, ninguna de las dos herramientas registra las compras.</p>
+    <p><b>Instagram y Facebook</b> (seguidores, comentarios, desgloses por edad y red): no se consultaron en este corte. Quedan para el informe de cierre.</p>
+    <p><b>Ventas y cotizaciones por WhatsApp</b> (personas y empresas): las anotamos hoy con Esperanza.</p>
+  </div>
+  <p class="nota">Estamos instalando una medición más completa en la tienda: Google Analytics con comercio electrónico (qué piezas se ven, cuáles se agregan al carrito, cuáles se compran) y mapas de calor (dónde tocan y hasta dónde bajan las personas en cada página).</p>
+</section>
+
+<section>
+  <h2>Para llenar <em>hoy en la reunión</em></h2>
+  <table class="llenar">
+    <thead><tr><th>Pregunta</th><th>Respuesta</th></tr></thead>
+    <tbody>
+      <tr><td>¿Ya le llegó la plata de las dos ventas de la página?</td><td></td></tr>
+      <tr><td>¿Ya se enviaron? ¿Por cuál transportadora? (foto de las guías)</td><td></td></tr>
+      <tr><td>¿Cuántas personas le escribieron por WhatsApp esta semana y cuántas compraron? ¿Qué piezas?</td><td></td></tr>
+      <tr><td>¿Alguna empresa pidió cotización de regalos para su equipo?</td><td></td></tr>
+      <tr><td>¿Qué preguntan más? (precio, envío, tamaño, personalización)</td><td></td></tr>
+      <tr><td>¿Cuántas piezas más alcanza a pintar y entregar antes del 16 de diciembre?</td><td></td></tr>
+      <tr><td>Configurar juntos la URL de eventos en el panel de Wompi</td><td></td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section>
+  <h2>El catálogo <em>en el celular</em></h2>
+  <div class="cat">
+    <img src="img/catalogo.jpg" alt="Páginas del catálogo de Navidad">
+    <div>
+      <p>El catálogo de 80 páginas es muy completo, pero <b>pesa 9 MB y a varias personas no les abre en el celular</b>. Esperanza empezó a mandar el enlace de la tienda, y fue justo por la tienda que llegaron las ventas.</p>
+      <p><b>Desde ahora:</b> cuando alguien escriba, enviar primero el enlace <b>esperanzaarcila.com/tienda</b>. Vamos a preparar una versión corta del catálogo (unas 10 páginas, solo Navidad y precios) para quien prefiera verlo en PDF.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Instagram y Facebook</h2>
+  <p>Publicaciones programadas hasta el cierre de Navidad:</p>
+  <div class="ig" style="grid-template-columns:repeat(6,1fr)">
+    <figure><img src="img/p-r8.jpg" alt=""><figcaption><b>Video Navidad en familia</b><br>4 dic</figcaption></figure>
+    <figure><img src="img/p07.jpg" alt=""><figcaption><b>Así nace una pieza</b><br>7 dic</figcaption></figure>
+    <figure><img src="img/p08.jpg" alt=""><figcaption><b>Regalos pequeños, con alma</b><br>9 dic</figcaption></figure>
+    <figure class="falta"><img src="img/p-r4.jpg" alt=""><figcaption><b>Video Pinto emociones</b><br>11 dic · por subir</figcaption></figure>
+    <figure class="prog"><img src="img/p11.jpg" alt=""><figcaption><b>Faltan 3 días</b><br>lun 14 dic · 7 pm</figcaption></figure>
+    <figure class="prog"><img src="img/p12.jpg" alt=""><figcaption><b>Hoy es el último día</b><br>mié 16 dic · 9 am</figcaption></figure>
+  </div>
+  <p class="nota">Las publicaciones del 4, 7 y 9 de diciembre estaban programadas; no verificamos en este corte que hayan salido. El 6 de diciembre Esperanza cambió el enlace de la biografía de Instagram a esperanzaarcila.com/tienda (el anterior había vencido y no dejaba comprar).</p>
+</section>
+
+<section>
+  <h2>Plan <em>de cierre</em></h2>
+  <table>
+    <thead><tr><th>Acción concreta</th><th>Quién</th><th>Cuándo</th></tr></thead>
+    <tbody>
+      <tr><td>Pegar la URL de eventos en el panel de Wompi para que la tienda reciba los pagos.</td><td>Esperanza + We Rock</td><td>hoy, en la reunión</td></tr>
+      <tr><td>Registrar como pagadas las dos ventas y evitar que la tienda cancele sola los pedidos que esperan pago.</td><td>We Rock</td><td>11 dic</td></tr>
+      <tr><td>Pedir cédula en la compra, datos de quien recibe, opción regalo con mensaje para la tarjeta y fecha deseada de entrega.</td><td>We Rock</td><td>11 dic</td></tr>
+      <tr><td>Medición completa: Google Analytics con comercio electrónico y mapas de calor.</td><td>We Rock</td><td>esta semana</td></tr>
+      <tr><td>Enviar las dos ventas por transportadora y mandar foto de las guías.</td><td>Esperanza</td><td>según la fecha que pida cada cliente</td></tr>
+      <tr><td>Cierre de los anuncios.</td><td>Meta (automático)</td><td>12 dic, medianoche</td></tr>
+      <tr><td>Último día de pedidos de Navidad.</td><td>Esperanza</td><td>16 dic</td></tr>
+      <tr><td>Informe de cierre y propuesta para enero: anuncios hacia la tienda con compras medidas, catálogo corto.</td><td>We Rock</td><td>17 dic</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<footer>We Rock · Informe de campañas Meta Ads Nº 03 · Esperanza Arcila · Corte 10 de diciembre de 2026 · Datos: Administrador de anuncios de Meta (cuenta CP Artify, consultado el 11 dic), pedidos de WooCommerce y aviso de Wompi a Esperanza (7 dic). Cortes semanales: bloque "esta semana" + bloque "acumulado desde el 18 nov". Datos crudos en <a href="https://github.com/Werockagencia/esperanza-arcila-reportes/tree/main/data">data/</a>. Próximo corte: 17 de diciembre (cierre). Informes anteriores: <a href="../2026-12-03/">3 de diciembre</a> · <a href="../2026-11-26/">26 de noviembre</a>.</footer>
+</div>
+</body>
+</html>
