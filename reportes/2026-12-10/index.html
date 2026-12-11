@@ -156,8 +156,8 @@ table.det{display:block;overflow-x:auto;font-size:13px}table.det th,table.det td
     <p>Esto también explica por qué el pixel de Meta y Google Analytics <strong>no registraron ninguna compra</strong>: para ellos las ventas no existieron, y por eso no pueden aprender a buscar más compradores parecidos.</p>
     <p><strong>Cómo se arregla:</strong></p>
     <p>1. En el panel de Wompi (comercios.wompi.co → Desarrolladores) hay que pegar esta dirección en "URL de eventos": <b>https://esperanzaarcila.com/?wc-api=wc_wompi</b>. Lo hacemos juntos en la reunión, con el acceso de Esperanza.</p>
-    <p>2. We Rock ajusta la tienda para que no cancele sola los pedidos que esperan pago.</p>
-    <p>3. Registramos a mano estas dos ventas como pagadas, para que queden en las cuentas de la tienda.</p>
+    <p>2. <b>Hecho el 11 dic:</b> la tienda ya no cancela sola los pedidos que esperan pago.</p>
+    <p>3. <b>Pendiente:</b> marcar estas dos ventas como pagadas en la tienda. Lo decide David, porque al hacerlo la tienda le envía un correo al cliente.</p>
   </div>
 </section>
 
@@ -244,7 +244,7 @@ table.det{display:block;overflow-x:auto;font-size:13px}table.det th,table.det td
   <div class="simple">
     <p><strong>Qué nos dicen estas ventas:</strong></p>
     <p>• <strong>El León es la pieza estrella</strong>: está en los dos pedidos. En el informe anterior ya era de las más agregadas al carrito.</p>
-    <p>• <strong>Se compra para regalar</strong>, y muchas veces lo paga una persona y lo recibe otra en otra ciudad (o desde otro país). Por eso estamos agregando en la página los datos de quien recibe, la opción "es un regalo" con mensaje para la tarjeta, y la fecha en que lo necesitan.</p>
+    <p>• <strong>Se compra para regalar</strong>, y muchas veces lo paga una persona y lo recibe otra en otra ciudad (o desde otro país). Por eso, <b>desde el 11 de diciembre</b>, al comprar en la página se pide la cédula, el celular y la cédula de quien recibe (si es otra persona), la opción "es un regalo" con el mensaje para la tarjeta escrita a mano, y para cuándo lo necesitan. Todo le llega a Esperanza en el correo del pedido.</p>
     <p>• <strong>La compradora de Estados Unidos lo intentó varias veces antes de lograrlo</strong> (ver informe Nº 02). Es buena noticia que haya insistido, pero hay que hacerle el camino más fácil a los siguientes.</p>
     <p>• Una venta llegó <strong>desde Google, sin anuncios</strong>: la página ya empieza a aparecer cuando alguien busca figuras pintadas a mano.</p>
   </div>
@@ -287,11 +287,12 @@ table.det{display:block;overflow-x:auto;font-size:13px}table.det th,table.det td
 <section>
   <h2>Lo que todavía <em>no pudimos medir</em></h2>
   <div class="pend">
-    <p><b>Recorrido dentro de la tienda (pixel de Meta)</b> y <b>piezas más vistas (Google Analytics)</b>: no se consultaron en este corte. Además, mientras el aviso de Wompi no funcione, ninguna de las dos herramientas registra las compras.</p>
+    <p><b>Recorrido dentro de la tienda (pixel de Meta)</b>: no se consultó en este corte. Mientras el aviso de Wompi no funcione, el pixel no registra las compras.</p>
+    <p><b>Google Analytics</b>: lo conectó el proveedor anterior con su propia cuenta y no tenemos acceso. Por eso instalamos una medición propia (abajo).</p>
     <p><b>Instagram y Facebook</b> (seguidores, comentarios, desgloses por edad y red): no se consultaron en este corte. Quedan para el informe de cierre.</p>
     <p><b>Ventas y cotizaciones por WhatsApp</b> (personas y empresas): las anotamos hoy con Esperanza.</p>
   </div>
-  <p class="nota">Estamos instalando una medición más completa en la tienda: Google Analytics con comercio electrónico (qué piezas se ven, cuáles se agregan al carrito, cuáles se compran) y mapas de calor (dónde tocan y hasta dónde bajan las personas en cada página).</p>
+  <div class="simple"><p><strong>Nuevo desde el 11 de diciembre: medición propia en la tienda.</strong> Ahora la página cuenta, paso a paso, cuántas personas entran, ven una pieza, la agregan al carrito, llegan a pagar, hacen el pedido y pagan. Lo separa por de dónde llegan (Meta, Instagram, Google, WhatsApp o directo), por campaña, por pieza y por tipo de dispositivo. No usa cookies de terceros ni guarda la dirección IP de nadie.</p><p>Empieza a medir desde hoy, así que <strong>el informe Nº 04 ya trae las piezas más vistas y el recorrido completo</strong>. Los mapas de calor (dónde tocan las personas en cada página) quedan listos para encenderse cuando creemos la cuenta de Microsoft Clarity.</p></div>
 </section>
 
 <section>
@@ -341,9 +342,11 @@ table.det{display:block;overflow-x:auto;font-size:13px}table.det th,table.det td
     <thead><tr><th>Acción concreta</th><th>Quién</th><th>Cuándo</th></tr></thead>
     <tbody>
       <tr><td>Pegar la URL de eventos en el panel de Wompi para que la tienda reciba los pagos.</td><td>Esperanza + We Rock</td><td>hoy, en la reunión</td></tr>
-      <tr><td>Registrar como pagadas las dos ventas y evitar que la tienda cancele sola los pedidos que esperan pago.</td><td>We Rock</td><td>11 dic</td></tr>
-      <tr><td>Pedir cédula en la compra, datos de quien recibe, opción regalo con mensaje para la tarjeta y fecha deseada de entrega.</td><td>We Rock</td><td>11 dic</td></tr>
-      <tr><td>Medición completa: Google Analytics con comercio electrónico y mapas de calor.</td><td>We Rock</td><td>esta semana</td></tr>
+      <tr><td>La tienda ya no cancela sola los pedidos que esperan pago. <span class="tag ok">Hecho</span></td><td>We Rock</td><td>11 dic</td></tr>
+      <tr><td>Marcar como pagadas las dos ventas en la tienda (envía correo al cliente).</td><td>David decide</td><td>pendiente</td></tr>
+      <tr><td>Cédula en la compra, datos de quien recibe, opción regalo con mensaje para la tarjeta y fecha deseada de entrega. <span class="tag ok">Hecho</span></td><td>We Rock</td><td>11 dic</td></tr>
+      <tr><td>Medición propia de la tienda (recorrido, origen, campaña, pieza, dispositivo). <span class="tag ok">Hecho</span></td><td>We Rock</td><td>11 dic</td></tr>
+      <tr><td>Mapas de calor: crear la cuenta de Microsoft Clarity y pegar el ID (ya está todo listo en la tienda).</td><td>We Rock</td><td>esta semana</td></tr>
       <tr><td>Enviar las dos ventas por transportadora y mandar foto de las guías.</td><td>Esperanza</td><td>según la fecha que pida cada cliente</td></tr>
       <tr><td>Cierre de los anuncios.</td><td>Meta (automático)</td><td>12 dic, medianoche</td></tr>
       <tr><td>Último día de pedidos de Navidad.</td><td>Esperanza</td><td>16 dic</td></tr>
