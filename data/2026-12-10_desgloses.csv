@@ -1,0 +1,26 @@
+desglose,segmento,campanas,periodo,resultados,costo_por_resultado,gasto,impresiones,alcance,nota
+edad,18-24,C1+C4+C5,2026-11-18/2026-12-10,1,1485,1485,143,96,conversaciones WhatsApp
+edad,25-34,C1+C4+C5,2026-11-18/2026-12-10,5,4815,24076,1376,947,
+edad,35-44,C1+C4+C5,2026-11-18/2026-12-10,6,4163,24978,1946,1369,
+edad,45-54,C1+C4+C5,2026-11-18/2026-12-10,24,4133,99185,7290,4963,
+edad,55-64,C1+C4+C5,2026-11-18/2026-12-10,36,4843,174359,12785,8640,
+edad,65+,C1+C4+C5,2026-11-18/2026-12-10,27,6427,173527,,,C1 65+ calculado como total C1 menos las demas edades
+edad_visitas,18-24,C2,2026-11-18/2026-12-10,6,43,258,52,40,visitas a la tienda
+edad_visitas,25-34,C2,2026-11-18/2026-12-10,29,50,1455,309,246,
+edad_visitas,35-44,C2,2026-11-18/2026-12-10,22,63,1381,281,233,
+edad_visitas,45-54,C2,2026-11-18/2026-12-10,42,78,3294,753,620,
+edad_visitas,55-64,C2,2026-11-18/2026-12-10,166,73,12120,2474,2049,
+edad_visitas,65+,C2,2026-11-18/2026-12-10,322,70,22574,4324,3497,
+sexo,Mujer,C1,2026-11-18/2026-12-10,33,4481,147863,7027,5175,C5 y C3 solo mujeres por segmentacion
+sexo,Hombre,C1,2026-11-18/2026-12-10,12,2779,33348,2187,1331,
+sexo_visitas,Mujer,C2,2026-11-18/2026-12-10,543,69,37697,7470,6036,
+sexo_visitas,Hombre,C2,2026-11-18/2026-12-10,38,78,2975,624,489,
+plataforma,Facebook,C1,2026-11-18/2026-12-10,38,3153,119820,7484,5246,
+plataforma,Instagram,C1,2026-11-18/2026-12-10,7,9343,65400,1829,1489,
+plataforma,Facebook,C5,2026-12-04/2026-12-10,38,5919,224906,20892,13816,C5 salio 100% en Facebook
+plataforma,Facebook,C2,2026-11-18/2026-12-10,574,70,39927,7957,6552,visitas
+anuncio,C1 Reel 01 Me olvide de vivir (video),C1,2026-11-18/2026-12-10,43,4212,181114,8898,6430,
+anuncio,C1 Carrusel Navidad con precios (imagen),C1,2026-11-18/2026-12-10,2,2372,4743,506,430,
+anuncio,C5 Video v4 largo (video),C5,2026-12-04/2026-12-10,38,5919,224906,20892,13816,
+anuncio,C4 Video v4 corto B2B (video),C4,2026-12-04/2026-12-09,16,5428,86847,5427,4096,
+anuncio,C3 Navidad Elige la tuya (imagen),C3,2026-12-04/2026-12-10,0,,108,4,2,

@@ -101,6 +101,35 @@ table.det{display:block;overflow-x:auto;font-size:13px}table.det th,table.det td
 .alerta-box p{margin:.4em 0}.alerta-box strong{color:#a8430c}
 .pend{background:#f6f1f8;border-left:6px solid var(--morado);padding:16px 22px;border-radius:4px;margin:18px 0;font-size:15px}
 .pend b{color:var(--morado)}
+/* gráficos */
+.graf{background:var(--papel);border:1px solid var(--linea);border-radius:6px;padding:20px 22px;break-inside:avoid}
+.graf h3{font-size:18px;margin-bottom:4px}
+.graf .sub{font-size:13px;color:var(--suave);margin:0 0 14px}
+.hb{display:grid;grid-template-columns:118px 1fr 96px;align-items:center;gap:10px;margin:7px 0;font-size:14px}
+.hb .t{height:24px;background:#f3ece1;border-radius:3px;overflow:hidden}
+.hb .t i{display:block;height:100%;background:var(--teal);border-radius:3px}
+.hb .t i.r{background:var(--rosa)}.hb .t i.n{background:var(--naranja)}.hb .t i.v{background:var(--vino)}.hb .t i.g{background:#c9bba8}
+.hb .v{font-family:Fraunces,serif;font-weight:600;text-align:right;font-size:16px}
+.hb .v small{display:block;font-family:Manrope,sans-serif;font-weight:400;font-size:11px;color:var(--suave)}
+.hb.top .l{font-weight:800}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px}
+.vs{display:flex;align-items:flex-end;gap:28px;height:190px;padding:10px 10px 0;border-bottom:2px solid var(--tinta)}
+.vs div{flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%}
+.vs b{font-family:Fraunces,serif;font-size:22px;margin-bottom:6px}
+.vs i{display:block;width:100%;max-width:140px;border-radius:4px 4px 0 0}
+.vs-l{display:flex;gap:28px;padding:8px 10px 0;font-size:13px;color:var(--suave);text-align:center}.vs-l span{flex:1}
+.dona{display:flex;align-items:center;gap:18px}
+.dona .c{width:110px;height:110px;border-radius:50%;flex:none;position:relative}
+.dona .c::after{content:"";position:absolute;inset:22px;background:var(--papel);border-radius:50%}
+.dona ul{list-style:none;padding:0;margin:0;font-size:14px}
+.dona li{margin:4px 0}.dona li i{display:inline-block;width:11px;height:11px;border-radius:2px;margin-right:7px;vertical-align:-1px}
+.hall{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px}
+.hall div{background:var(--papel);border:1px solid var(--linea);border-top:5px solid var(--rosa);border-radius:6px;padding:16px}
+.hall b{display:block;font-family:Fraunces,serif;font-size:26px;line-height:1.1;color:var(--vino)}
+.hall p{margin:6px 0 0;font-size:14px}
+.fun .hb{grid-template-columns:190px 1fr 80px}
+@media (max-width:720px){.g2,.hall{grid-template-columns:1fr}.hb{grid-template-columns:90px 1fr 80px}.fun .hb{grid-template-columns:120px 1fr 64px}}
+@media print{.graf,.hall div{break-inside:avoid}}
 </style>
 </head>
 <body>
@@ -145,6 +174,27 @@ table.det{display:block;overflow-x:auto;font-size:13px}table.det th,table.det td
     <div class="kpi ok"><b>$646.000</b><span>vendidos por la página (Wompi reporta $648.000)</span></div>
     <div class="kpi"><b>$538.797</b><span>invertidos en anuncios desde el 18 nov</span></div>
     <div class="kpi ok"><b>1,2×</b><span>lo vendido por la página ya supera lo invertido en anuncios</span></div>
+  </div>
+  <div class="g2">
+    <div class="graf">
+      <h3>Lo invertido frente a lo vendido</h3>
+      <p class="sub">Acumulado 18 nov – 10 dic · solo ventas por la página</p>
+      <div class="vs">
+        <div><b>$538.797</b><i style="height:83%;background:#c9bba8"></i></div>
+        <div><b>$646.000</b><i style="height:100%;background:var(--teal)"></i></div>
+      </div>
+      <div class="vs-l"><span>Anuncios en Meta</span><span>Ventas por la página</span></div>
+      <p class="nota" style="margin-top:10px">Sin contar las ventas por WhatsApp, que anotamos hoy con Esperanza.</p>
+    </div>
+    <div class="graf">
+      <h3>Más conversaciones, pero más caras</h3>
+      <p class="sub">Conversaciones por WhatsApp y lo que costó cada una</p>
+      <div class="vs">
+        <div><b>40</b><i style="height:68%;background:var(--naranja)"></i></div>
+        <div><b>59</b><i style="height:100%;background:var(--rosa)"></i></div>
+      </div>
+      <div class="vs-l"><span>18 nov – 3 dic<br><b style="color:var(--tinta)">$3.951</b> c/u</span><span>4 – 10 dic<br><b style="color:var(--tinta)">$5.755</b> c/u</span></div>
+    </div>
   </div>
 </section>
 
@@ -231,6 +281,129 @@ table.det{display:block;overflow-x:auto;font-size:13px}table.det th,table.det td
   <p class="nota">Fuente: Administrador de anuncios de Meta, cuenta CP Artify, consultado el 11 de diciembre por la mañana (C5 y C3 siguen activas hasta el 12 dic, así que sus cifras todavía suben). "Alcance" suma las personas de cada campaña: alguien que vio dos campañas cuenta dos veces. El acumulado de C1 ($185.857) es un poco mayor que la suma de los informes anteriores porque Meta termina de cerrar los datos de cada día al día siguiente.</p>
 </section>
 
+<section id="audiencia">
+  <h2>¿Quién le escribe <em>a Esperanza?</em></h2>
+  <p class="lead">Las 99 conversaciones por WhatsApp desde el 18 de noviembre, separadas por edad, sexo y red social. Así sabemos a quién hablarle en lo que queda de diciembre y en enero.</p>
+
+  <div class="hall">
+    <div><b>88 %</b><p>de las conversaciones son de personas de <b>45 años o más</b>.</p></div>
+    <div><b>55 – 64</b><p>es la edad que <b>más escribe</b>: 36 de las 99 conversaciones.</p></div>
+    <div><b>3 veces</b><p>más cara una conversación en <b>Instagram</b> que en <b>Facebook</b>.</p></div>
+  </div>
+
+  <div class="g2">
+    <div class="graf">
+      <h3>Conversaciones por edad</h3>
+      <p class="sub">Campañas a WhatsApp (C1, C4 y C5) · 18 nov – 10 dic</p>
+      <div class="hb"><span class="l">18 – 24</span><span class="t"><i style="width:3%"></i></span><span class="v">1</span></div>
+      <div class="hb"><span class="l">25 – 34</span><span class="t"><i style="width:14%"></i></span><span class="v">5</span></div>
+      <div class="hb"><span class="l">35 – 44</span><span class="t"><i style="width:17%"></i></span><span class="v">6</span></div>
+      <div class="hb"><span class="l">45 – 54</span><span class="t"><i style="width:67%"></i></span><span class="v">24</span></div>
+      <div class="hb top"><span class="l">55 – 64</span><span class="t"><i class="v" style="width:100%"></i></span><span class="v">36</span></div>
+      <div class="hb"><span class="l">65 o más</span><span class="t"><i style="width:75%"></i></span><span class="v">27</span></div>
+    </div>
+    <div class="graf">
+      <h3>Lo que costó cada conversación, por edad</h3>
+      <p class="sub">Más corta la barra, más barata la conversación</p>
+      <div class="hb"><span class="l">18 – 24</span><span class="t"><i class="g" style="width:23%"></i></span><span class="v">$1.485<small>solo 1 chat</small></span></div>
+      <div class="hb"><span class="l">25 – 34</span><span class="t"><i class="n" style="width:75%"></i></span><span class="v">$4.815</span></div>
+      <div class="hb"><span class="l">35 – 44</span><span class="t"><i class="n" style="width:65%"></i></span><span class="v">$4.163</span></div>
+      <div class="hb top"><span class="l">45 – 54</span><span class="t"><i style="width:64%"></i></span><span class="v">$4.133<small>la más barata</small></span></div>
+      <div class="hb"><span class="l">55 – 64</span><span class="t"><i class="n" style="width:75%"></i></span><span class="v">$4.843</span></div>
+      <div class="hb"><span class="l">65 o más</span><span class="t"><i class="r" style="width:100%"></i></span><span class="v">$6.427<small>la más cara</small></span></div>
+    </div>
+  </div>
+
+  <div class="g2">
+    <div class="graf">
+      <h3>Mujeres y hombres</h3>
+      <p class="sub">Campaña C1, la única abierta a los dos (C5 y C3 eran solo para mujeres)</p>
+      <div class="dona">
+        <div class="c" style="background:conic-gradient(var(--teal) 0 73%,var(--naranja) 73% 100%)"></div>
+        <ul>
+          <li><i style="background:var(--teal)"></i><b>Mujeres:</b> 33 conversaciones · <b>$4.481</b> c/u</li>
+          <li><i style="background:var(--naranja)"></i><b>Hombres:</b> 12 conversaciones · <b>$2.779</b> c/u</li>
+        </ul>
+      </div>
+      <p style="font-size:14px;margin:14px 0 0">Los hombres escriben menos, pero <b>cada conversación cuesta 38 % menos</b>. Muchos buscan un regalo para su mamá o su esposa. En la tienda, el 93 % de las visitas desde anuncios fueron de mujeres.</p>
+    </div>
+    <div class="graf">
+      <h3>Facebook o Instagram</h3>
+      <p class="sub">Campaña C1, la única que salió en las dos redes</p>
+      <div class="hb"><span class="l">Facebook</span><span class="t"><i style="width:34%"></i></span><span class="v">$3.153<small>38 chats</small></span></div>
+      <div class="hb"><span class="l">Instagram</span><span class="t"><i class="r" style="width:100%"></i></span><span class="v">$9.343<small>7 chats</small></span></div>
+      <p style="font-size:14px;margin:14px 0 0">El público de Esperanza está en <b>Facebook</b>. Por eso C5, C4 y C3 salieron casi completas allí. Instagram sirve para mostrar la obra y la historia (contenido normal), no tanto para pagar anuncios.</p>
+    </div>
+  </div>
+
+  <div class="graf" style="margin-top:16px">
+    <h3>¿Quién entró a la tienda desde los anuncios?</h3>
+    <p class="sub">Campaña C2 · 587 visitas a esperanzaarcila.com · noviembre · $70 por visita</p>
+    <div class="hb"><span class="l">18 – 24</span><span class="t"><i class="g" style="width:2%"></i></span><span class="v">6<small>1 %</small></span></div>
+    <div class="hb"><span class="l">25 – 34</span><span class="t"><i class="g" style="width:9%"></i></span><span class="v">29<small>5 %</small></span></div>
+    <div class="hb"><span class="l">35 – 44</span><span class="t"><i class="g" style="width:7%"></i></span><span class="v">22<small>4 %</small></span></div>
+    <div class="hb"><span class="l">45 – 54</span><span class="t"><i class="g" style="width:13%"></i></span><span class="v">42<small>7 %</small></span></div>
+    <div class="hb"><span class="l">55 – 64</span><span class="t"><i style="width:52%"></i></span><span class="v">166<small>28 %</small></span></div>
+    <div class="hb top"><span class="l">65 o más</span><span class="t"><i class="v" style="width:100%"></i></span><span class="v">322<small>55 %</small></span></div>
+    <p style="font-size:14px;margin:14px 0 0">Las personas de 65 o más son las que más entran a mirar la tienda, pero las que más caro salen cuando escriben. Las de <b>45 a 64</b> son las que más conversan, y a mejor precio.</p>
+  </div>
+</section>
+
+<section id="formato">
+  <h2>¿Video o imagen? <em>Lo que de verdad funcionó</em></h2>
+  <div class="g2">
+    <div class="graf">
+      <h3>Conversaciones por anuncio</h3>
+      <p class="sub">Todos los anuncios desde el 18 nov</p>
+      <div class="hb top"><span class="l">Video "Me olvidé de vivir" (C1)</span><span class="t"><i style="width:100%"></i></span><span class="v">43<small>$4.212 c/u</small></span></div>
+      <div class="hb"><span class="l">Video "Su sueño" (C5)</span><span class="t"><i style="width:88%"></i></span><span class="v">38<small>$5.919 c/u</small></span></div>
+      <div class="hb"><span class="l">Video empresas (C4)</span><span class="t"><i style="width:37%"></i></span><span class="v">16<small>$5.428 c/u</small></span></div>
+      <div class="hb"><span class="l">Carrusel con precios (C1)</span><span class="t"><i class="n" style="width:5%"></i></span><span class="v">2<small>$2.372 c/u</small></span></div>
+      <div class="hb"><span class="l">Imagen remarketing (C3)</span><span class="t"><i class="g" style="width:1%"></i></span><span class="v">0<small>$108 gastados</small></span></div>
+    </div>
+    <div class="graf">
+      <h3>Cómo se repartió la plata</h3>
+      <p class="sub">Anuncios a WhatsApp y remarketing</p>
+      <div class="dona">
+        <div class="c" style="background:conic-gradient(var(--teal) 0 99%,var(--naranja) 99% 100%)"></div>
+        <ul>
+          <li><i style="background:var(--teal)"></i><b>Videos:</b> $492.867 · 97 conversaciones</li>
+          <li><i style="background:var(--naranja)"></i><b>Imágenes:</b> $4.851 · 2 conversaciones</li>
+        </ul>
+      </div>
+      <p style="font-size:14px;margin:14px 0 0"><b>Los videos hicieron casi todo el trabajo.</b> Meta casi no mostró las imágenes: les dio el 1 % de la plata. La historia de Esperanza contada por ella misma es lo que hace que la gente escriba.</p>
+    </div>
+  </div>
+</section>
+
+<section id="recorrido">
+  <h2>El camino <em>hasta la compra</em></h2>
+  <div class="graf fun">
+    <h3>De la visita al pago en la tienda</h3>
+    <p class="sub">Pixel de Meta · 18 nov – 3 dic (último dato disponible) · ventas reales según WooCommerce</p>
+    <div class="hb"><span class="l">Entraron a la página</span><span class="t"><i style="width:100%"></i></span><span class="v">2.200</span></div>
+    <div class="hb"><span class="l">Vieron una pieza</span><span class="t"><i style="width:44%"></i></span><span class="v">303</span></div>
+    <div class="hb"><span class="l">La agregaron al carrito</span><span class="t"><i class="n" style="width:22%"></i></span><span class="v">59</span></div>
+    <div class="hb"><span class="l">Llegaron a pagar</span><span class="t"><i class="r" style="width:10%"></i></span><span class="v">10</span></div>
+    <div class="hb top"><span class="l">Compraron</span><span class="t"><i class="v" style="width:5%"></i></span><span class="v">2</span></div>
+    <p class="nota" style="margin-top:10px">Barras en escala comprimida para que se vean los pasos pequeños.</p>
+  </div>
+  <div class="simple" style="border-left-color:var(--naranja)">
+    <p><strong>Dónde se pierde la venta:</strong> de 59 personas que agregaron una pieza al carrito, <b>solo 10 llegaron a pagar</b>. Ese es el paso que más gente deja. Por eso el 11 de diciembre mejoramos el pago: opción de regalo con mensaje, fecha de entrega y pedidos que ya no se cancelan solos. Desde ahora la medición propia de la tienda nos dice en qué pieza y desde qué red se va cada persona.</p>
+  </div>
+</section>
+
+<section id="decisiones">
+  <h2>Qué hacemos <em>con estos datos</em></h2>
+  <ol class="recos">
+    <li><b>Hasta el 12 dic, todo al video.</b> Las imágenes no están gastando, así que pausarlas no mueve nada. La plata que queda sigue en el video "Su sueño" (C5).</li>
+    <li><b>En enero, hablarle a 45 – 64 años en Facebook.</b> Es donde están el 61 % de las conversaciones y el mejor precio. Dejar Instagram para el contenido normal.</li>
+    <li><b>Probar un anuncio para hombres que buscan regalo</b> (para la mamá, la esposa o la abuela): escriben a $2.779, el precio más bajo que hemos visto.</li>
+    <li><b>Mandar los anuncios a la tienda, no solo a WhatsApp.</b> Las dos ventas fueron por la página, y la visita cuesta $70. Ahora que la tienda mide todo, podemos ver qué pieza vende y desde qué anuncio.</li>
+    <li><b>Grabar más videos cortos de Esperanza</b> pintando y contando la historia de cada pieza: es el formato que funciona.</li>
+  </ol>
+</section>
+
 <section>
   <h2>Las ventas <em>de la semana</em></h2>
   <table class="per">
@@ -289,7 +462,7 @@ table.det{display:block;overflow-x:auto;font-size:13px}table.det th,table.det td
   <div class="pend">
     <p><b>Recorrido dentro de la tienda (pixel de Meta)</b>: no se consultó en este corte. Mientras el aviso de Wompi no funcione, el pixel no registra las compras.</p>
     <p><b>Google Analytics</b>: lo conectó el proveedor anterior con su propia cuenta y no tenemos acceso. Por eso instalamos una medición propia (abajo).</p>
-    <p><b>Instagram y Facebook</b> (seguidores, comentarios, desgloses por edad y red): no se consultaron en este corte. Quedan para el informe de cierre.</p>
+    <p><b>Instagram y Facebook orgánico</b> (seguidores y comentarios): queda para el informe de cierre. Los desgloses de los anuncios por edad, sexo y red ya están arriba.</p>
     <p><b>Ventas y cotizaciones por WhatsApp</b> (personas y empresas): las anotamos hoy con Esperanza.</p>
   </div>
   <div class="simple"><p><strong>Nuevo desde el 11 de diciembre: medición propia en la tienda.</strong> Ahora la página cuenta, paso a paso, cuántas personas entran, ven una pieza, la agregan al carrito, llegan a pagar, hacen el pedido y pagan. Lo separa por de dónde llegan (Meta, Instagram, Google, WhatsApp o directo), por campaña, por pieza y por tipo de dispositivo. No usa cookies de terceros ni guarda la dirección IP de nadie.</p><p>Empieza a medir desde hoy, así que <strong>el informe Nº 04 ya trae las piezas más vistas y el recorrido completo</strong>. Los mapas de calor (dónde tocan las personas en cada página) quedan listos para encenderse cuando creemos la cuenta de Microsoft Clarity.</p></div>
