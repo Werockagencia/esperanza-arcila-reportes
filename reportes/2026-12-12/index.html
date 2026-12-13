@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Informe Nº 05 · Encuesta WhatsApp · Esperanza Arcila · 12 dic 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--crema:#FBF6EE;--papel:#fff;--tinta:#2B1D17;--suave:#6b5a50;--linea:#e7dccd;--vino:#5C1F2E;--teal:#1FA898;--rosa:#E8418A;--naranja:#F06A1E;--morado:#7A3E9A}
+*{box-sizing:border-box}
+body{margin:0;background:var(--crema);color:var(--tinta);font:16px/1.6 Manrope,system-ui,sans-serif}
+.wrap{max-width:980px;margin:0 auto;padding:40px 20px 80px}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.15;margin:0}
+h1{font-size:clamp(34px,6vw,56px);letter-spacing:-.01em}
+h1 em,h2 em{font-style:italic;font-weight:400;color:var(--vino)}
+h2{font-size:30px;margin-bottom:14px}
+h3{font-size:20px;margin-bottom:6px}
+.kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--suave);font-weight:700}
+header{border-bottom:2px solid var(--tinta);padding-bottom:24px;margin-bottom:36px}
+header .meta{display:flex;flex-wrap:wrap;gap:8px 28px;margin-top:16px;color:var(--suave);font-size:14px}
+section{margin:0 0 52px;break-inside:avoid}
+.lead{font-size:19px;max-width:760px}
+.simple{background:var(--papel);border-left:6px solid var(--teal);padding:22px 26px;border-radius:4px;margin:22px 0}
+.simple p{margin:.4em 0}
+.simple strong{color:var(--vino)}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:20px}
+.kpi{background:var(--papel);border:1px solid var(--linea);border-radius:6px;padding:18px}
+.kpi b{display:block;font-family:Fraunces,serif;font-size:34px;font-weight:600;line-height:1.1}
+.kpi span{font-size:13px;color:var(--suave)}
+.kpi.ok b{color:var(--teal)} .kpi.alerta b{color:var(--naranja)} .kpi.cero b{color:var(--rosa)}
+table{width:100%;border-collapse:collapse;background:var(--papel);border:1px solid var(--linea);font-size:15px}
+th,td{padding:11px 14px;text-align:right;border-bottom:1px solid var(--linea)}
+th:first-child,td:first-child{text-align:left}
+th{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--suave);font-weight:700;background:#fdfaf5}
+td.n{font-variant-numeric:tabular-nums}
+.camp{display:grid;grid-template-columns:150px 1fr;gap:22px;background:var(--papel);border:1px solid var(--linea);border-radius:6px;padding:20px;margin-bottom:16px}
+.camp img{width:150px;border-radius:4px;display:block}
+.tag{display:inline-block;font-size:12px;font-weight:700;padding:3px 10px;border-radius:99px;margin-left:8px;vertical-align:middle}
+.tag.ok{background:#dff4f1;color:#0f6f64}.tag.mal{background:#fde7d9;color:#a8430c}.tag.prog{background:#efe6f5;color:var(--morado)}
+.mini{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:12px}
+.mini div{background:var(--crema);border-radius:4px;padding:10px 12px}
+.mini b{display:block;font-size:20px;font-family:Fraunces,serif}
+.mini span{font-size:12px;color:var(--suave)}
+.embudo{display:flex;flex-direction:column;gap:8px;margin-top:16px}
+.paso{display:grid;grid-template-columns:220px 1fr 90px;align-items:center;gap:14px}
+.barra{height:26px;background:var(--linea);border-radius:3px;overflow:hidden}
+.barra i{display:block;height:100%;background:var(--teal)}
+.paso.rojo .barra i{background:var(--rosa)}
+.paso b{text-align:right;font-variant-numeric:tabular-nums}
+.ig{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin-top:16px}
+.ig figure{margin:0;font-size:12px;color:var(--suave)}
+.ig img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:3px;display:block}
+.ig .falta img{opacity:.35;filter:grayscale(1)}
+.ig figcaption b{color:var(--tinta)}
+ol.recos{padding-left:0;list-style:none;counter-reset:r}
+ol.recos li{counter-increment:r;background:var(--papel);border:1px solid var(--linea);border-radius:6px;padding:18px 20px 18px 70px;position:relative;margin-bottom:12px}
+ol.recos li::before{content:counter(r);position:absolute;left:20px;top:14px;font-family:Fraunces,serif;font-size:34px;color:var(--vino)}
+.nota{font-size:13px;color:var(--suave)}
+footer{border-top:1px solid var(--linea);padding-top:18px;font-size:13px;color:var(--suave)}
+@media (max-width:720px){.kpis{grid-template-columns:repeat(2,1fr)}.camp{grid-template-columns:1fr}.ig{grid-template-columns:repeat(3,1fr)}.paso{grid-template-columns:120px 1fr 60px}table{font-size:13px}th,td{padding:8px}}
+@media print{body{background:#fff}.wrap{padding:0 10mm}section{margin-bottom:28px}.kpi,.camp,table,.simple,ol.recos li{border-color:#ddd}}
+.tl{list-style:none;padding:0;margin:18px 0 0;border-left:3px solid var(--linea)}
+.tl li{position:relative;padding:0 0 16px 24px}
+.tl li::before{content:"";position:absolute;left:-8px;top:6px;width:13px;height:13px;border-radius:50%;background:var(--papel);border:3px solid var(--teal)}
+.tl li.hoy::before{background:var(--rosa);border-color:var(--rosa)}
+.tl li.meta::before{background:var(--vino);border-color:var(--vino)}
+.tl li>b:first-child{display:block;font-family:Fraunces,serif;font-size:18px}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px}
+.duo .camp{grid-template-columns:120px 1fr;margin:0}
+.duo .camp img{width:120px}
+.cat{display:grid;grid-template-columns:1.25fr 1fr;gap:24px;align-items:center}
+.cat img{width:100%;border-radius:6px;border:1px solid var(--linea)}
+.guion{background:#e7f6f3;border-radius:10px 10px 10px 2px;padding:14px 18px;margin:10px 0;max-width:560px;font-size:16px}
+.guion small{display:block;color:var(--suave);font-size:12px;margin-bottom:4px}
+.llenar td:last-child{min-width:140px;border-left:1px dashed var(--linea)}
+.ig{grid-template-columns:repeat(9,1fr)}
+.ig figure.prog img{outline:3px solid var(--morado);outline-offset:-3px}
+.per td:nth-child(2),.per th:nth-child(2){text-align:left}
+.per td:nth-child(2),.per th:nth-child(2){text-align:left}
+.bloques{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px}
+.bloque{background:var(--papel);border:1px solid var(--linea);border-radius:6px;padding:20px;border-top:6px solid var(--teal)}
+.bloque.acu{border-top-color:var(--vino)}
+.bq-tit{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:12px}
+.bq-tit span{font-family:Fraunces,serif;font-size:22px;font-weight:600}
+.bq-tit small{color:var(--suave);font-size:13px}
+.bq-kpis{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:14px}
+.bq-kpis div{background:var(--crema);border-radius:4px;padding:10px 12px}
+.bq-kpis b{display:block;font-family:Fraunces,serif;font-size:24px;line-height:1.1}
+.bloque.sem .bq-kpis b{color:#0f6f64}.bloque.acu .bq-kpis b{color:var(--vino)}
+.bq-kpis span{font-size:12px;color:var(--suave)}
+.bq-t{border:0;font-size:14px}.bq-t td{padding:7px 4px}
+@media (max-width:720px){.bloques{grid-template-columns:1fr}.bq-t{display:table}}
+.btn{display:inline-block;background:var(--vino);color:#fff;text-decoration:none;padding:10px 18px;border-radius:99px;font-weight:700;font-size:14px}
+@media (max-width:720px){table{display:block;overflow-x:auto}.duo .camp{grid-template-columns:1fr}.duo,.cat{grid-template-columns:1fr}.ig{grid-template-columns:repeat(3,1fr)}}
+table.det{display:block;overflow-x:auto;font-size:13px}table.det th,table.det td{padding:8px 9px;white-space:nowrap}
+</style>
+<style>
+.kpi.venta{border:2px solid var(--teal)}
+.alerta-box{background:#fff4ec;border-left:6px solid var(--naranja);padding:22px 26px;border-radius:4px;margin:22px 0}
+.alerta-box p{margin:.4em 0}.alerta-box strong{color:#a8430c}
+.pend{background:#f6f1f8;border-left:6px solid var(--morado);padding:16px 22px;border-radius:4px;margin:18px 0;font-size:15px}
+.pend b{color:var(--morado)}
+/* gráficos */
+.graf{background:var(--papel);border:1px solid var(--linea);border-radius:6px;padding:20px 22px;break-inside:avoid}
+.graf h3{font-size:18px;margin-bottom:4px}
+.graf .sub{font-size:13px;color:var(--suave);margin:0 0 14px}
+.hb{display:grid;grid-template-columns:118px 1fr 96px;align-items:center;gap:10px;margin:7px 0;font-size:14px}
+.hb .t{height:24px;background:#f3ece1;border-radius:3px;overflow:hidden}
+.hb .t i{display:block;height:100%;background:var(--teal);border-radius:3px}
+.hb .t i.r{background:var(--rosa)}.hb .t i.n{background:var(--naranja)}.hb .t i.v{background:var(--vino)}.hb .t i.g{background:#c9bba8}
+.hb .v{font-family:Fraunces,serif;font-weight:600;text-align:right;font-size:16px}
+.hb .v small{display:block;font-family:Manrope,sans-serif;font-weight:400;font-size:11px;color:var(--suave)}
+.hb.top .l{font-weight:800}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px}
+.vs{display:flex;align-items:flex-end;gap:28px;height:190px;padding:10px 10px 0;border-bottom:2px solid var(--tinta)}
+.vs div{flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%}
+.vs b{font-family:Fraunces,serif;font-size:22px;margin-bottom:6px}
+.vs i{display:block;width:100%;max-width:140px;border-radius:4px 4px 0 0}
+.vs-l{display:flex;gap:28px;padding:8px 10px 0;font-size:13px;color:var(--suave);text-align:center}.vs-l span{flex:1}
+.dona{display:flex;align-items:center;gap:18px}
+.dona .c{width:110px;height:110px;border-radius:50%;flex:none;position:relative}
+.dona .c::after{content:"";position:absolute;inset:22px;background:var(--papel);border-radius:50%}
+.dona ul{list-style:none;padding:0;margin:0;font-size:14px}
+.dona li{margin:4px 0}.dona li i{display:inline-block;width:11px;height:11px;border-radius:2px;margin-right:7px;vertical-align:-1px}
+.hall{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px}
+.hall div{background:var(--papel);border:1px solid var(--linea);border-top:5px solid var(--rosa);border-radius:6px;padding:16px}
+.hall b{display:block;font-family:Fraunces,serif;font-size:26px;line-height:1.1;color:var(--vino)}
+.hall p{margin:6px 0 0;font-size:14px}
+.fun .hb{grid-template-columns:190px 1fr 80px}
+@media (max-width:720px){.g2,.hall{grid-template-columns:1fr}.hb{grid-template-columns:90px 1fr 80px}.fun .hb{grid-template-columns:120px 1fr 64px}}
+@media print{.graf,.hall div{break-inside:avoid}}
+</style>
+<style>
+.cmp{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px}
+.cmp .graf b.big{display:block;font-family:Fraunces,serif;font-size:44px;line-height:1;color:var(--vino)}
+.cmp .graf.nuevo{border-top:6px solid var(--teal)}
+.cmp .graf.viejo{border-top:6px solid #c9bba8}
+.q{font-family:Fraunces,serif;font-style:italic;font-size:17px;color:var(--vino);margin:4px 0 2px}
+@media (max-width:720px){.cmp{grid-template-columns:1fr}}
+@media print{section{break-inside:auto}.graf,.guion,.hall div,ol.recos li,table tr,.kpi{break-inside:avoid}h2,.kicker{break-after:avoid}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="kicker">Esperanza Arcila · Arte que transforma · Informe Nº 05 · Encuesta WhatsApp</div>
+  <h1>Le preguntamos a 101 personas <em>por qué no compraron.</em></h1>
+  <div class="meta">
+    <span>Encuesta enviada el 12 dic 2026, 6:07–7:40 p. m.</span>
+    <span>Respuestas leídas chat por chat · corte 12 dic, 8:30 p. m.</span>
+    <span>Desde el WhatsApp Business de Esperanza</span>
+  </div>
+</header>
+
+<section>
+  <p class="lead">Esperanza aprobó un mensaje nuevo: un saludo con el nombre de cada persona, una encuesta de un toque y un agradecimiento. Se envió a todas las personas que escribieron por los anuncios. Después leímos los 101 chats uno por uno. Aquí está lo que contestaron. En este informe no aparece ningún nombre.</p>
+  <div class="simple">
+    <p><strong>En pocas palabras:</strong> en menos de dos horas respondieron 17 personas. Es la mejor respuesta que hemos tenido en el WhatsApp.</p>
+    <p><strong>El motivo número uno no es el precio:</strong> es <em>"no era el momento de comprar"</em>. El precio va en segundo lugar.</p>
+    <p><strong>Nadie se quejó</strong> del envío, de los tiempos de entrega ni de lo difícil de comprar en la página.</p>
+  </div>
+  <div class="kpis">
+    <div class="kpi"><b>101</b><span>personas recibieron la encuesta, cada una con su nombre</span></div>
+    <div class="kpi ok"><b>17</b><span>respondieron (17 %): votaron, escribieron o mandaron un audio</span></div>
+    <div class="kpi"><b>12</b><span>votaron en la encuesta</span></div>
+    <div class="kpi alerta"><b>11</b><span>chats esperan una respuesta de Esperanza</span></div>
+  </div>
+</section>
+
+<section id="mensaje">
+  <div class="kicker">Lo que se envió</div>
+  <h2>El mensaje que aprobó <em>Esperanza</em></h2>
+  <div class="g2">
+    <div class="graf">
+      <h3>1 · Saludo</h3>
+      <div class="guion"><small>Esperanza</small>¡Hola, Ana! ❤️ Soy Esperanza Arcila. En días pasados me contactaste para tener información de mis productos. Cada pieza está hecha con mucha dedicación, ilusión y amor. ¿Me regalarías unos segundos para contarme por qué no te decidiste a comprar? Puedes marcar una o varias opciones aquí abajo 👇</div>
+      <h3 style="margin-top:14px">3 · Cierre</h3>
+      <div class="guion"><small>Esperanza</small>Te agradezco de corazón tu sinceridad y el tiempo que me regalas. Tu opinión es muy valiosa para seguir creciendo como artista y emprendedora. Un abrazo, Esperanza ❤️</div>
+    </div>
+    <div class="graf">
+      <h3>2 · Encuesta</h3>
+      <p class="q">¿Por qué no te decidiste?</p>
+      <p class="sub">Se pueden marcar varias opciones.</p>
+      <ol style="margin:0;padding-left:20px;font-size:15px;line-height:1.9">
+        <li>El precio</li><li>El costo del envío</li><li>No encontré el diseño o color que buscaba</li><li>Los tiempos de entrega</li><li>Me faltó información de los productos</li><li>Fue difícil hacer la compra</li><li>No era el momento de comprar</li><li>Otra razón (cuéntame)</li>
+      </ol>
+    </div>
+  </div>
+  <p class="nota">"Ana" es un nombre de ejemplo. A las 11 personas cuyo nombre no se conoce les llegó "¡Hola!" sin nombre. A una persona no se le envió porque está a punto de comprar.</p>
+</section>
+
+<section id="resultados">
+  <div class="kicker">Resultados</div>
+  <h2>Por qué no <em>se decidieron</em></h2>
+  <div class="graf">
+    <h3>Respuestas a la encuesta</h3>
+    <p class="sub">12 personas votaron. Varias marcaron dos opciones, por eso suman más de 12.</p>
+    <div class="hb top"><span class="l">No era el momento</span><span class="t"><i class="v" style="width:100%"></i></span><span class="v">6<small>de 12</small></span></div>
+    <div class="hb"><span class="l">El precio</span><span class="t"><i class="r" style="width:67%"></i></span><span class="v">4<small>de 12</small></span></div>
+    <div class="hb"><span class="l">Otra razón</span><span class="t"><i class="g" style="width:33%"></i></span><span class="v">2<small>no escribieron cuál</small></span></div>
+    <div class="hb"><span class="l">No encontré el diseño</span><span class="t"><i class="n" style="width:17%"></i></span><span class="v">1</span></div>
+    <div class="hb"><span class="l">Me faltó información</span><span class="t"><i class="n" style="width:17%"></i></span><span class="v">1</span></div>
+    <div class="hb"><span class="l">Costo del envío</span><span class="t"><i style="width:0"></i></span><span class="v">0</span></div>
+    <div class="hb"><span class="l">Tiempos de entrega</span><span class="t"><i style="width:0"></i></span><span class="v">0</span></div>
+    <div class="hb"><span class="l">Difícil comprar</span><span class="t"><i style="width:0"></i></span><span class="v">0</span></div>
+  </div>
+  <div class="g2">
+    <div class="graf">
+      <h3>Lo que escribieron con sus palabras</h3>
+      <p class="sub">Mensajes de texto que llegaron después de la encuesta.</p>
+      <div class="guion" style="background:#fff;border:1px solid var(--linea)"><small>Clienta</small>"Valoro mucho tu trabajo hecho a mano… pero lamentablemente no tengo los recursos. Lo que cuesta lo vale. Más adelante me pondré en contacto contigo."</div>
+      <div class="guion" style="background:#fff;border:1px solid var(--linea)"><small>Clienta</small>"No estoy comprando regalos. Hacemos paqueticos de galletas para amigas y amigos."</div>
+      <div class="guion" style="background:#fff;border:1px solid var(--linea)"><small>Clienta</small>"Gracias, será en otra oportunidad."</div>
+      <div class="guion" style="background:#fff;border:1px solid var(--linea)"><small>Clienta</small>"No encontré lo que buscaba."</div>
+      <div class="guion" style="background:#fff4ec;border:1px solid #f3c9a8"><small>Clienta · espera respuesta</small>"¿Dónde puedo ver los productos?"</div>
+    </div>
+    <div class="graf">
+      <h3>Todo junto: encuesta + mensajes</h3>
+      <p class="sub">13 personas dieron un motivo. Cada una cuenta una vez por cada motivo.</p>
+      <div class="hb top"><span class="l">No era el momento</span><span class="t"><i class="v" style="width:100%"></i></span><span class="v">7</span></div>
+      <div class="hb"><span class="l">El precio / presupuesto</span><span class="t"><i class="r" style="width:57%"></i></span><span class="v">4</span></div>
+      <div class="hb"><span class="l">No encontró lo que buscaba</span><span class="t"><i class="n" style="width:14%"></i></span><span class="v">1</span></div>
+      <div class="hb"><span class="l">Le faltó información</span><span class="t"><i class="n" style="width:14%"></i></span><span class="v">1</span></div>
+      <div class="hb"><span class="l">Otra razón sin explicar</span><span class="t"><i class="g" style="width:29%"></i></span><span class="v">2</span></div>
+      <p class="nota" style="margin-top:14px">Además llegaron 3 audios y 1 sticker que Esperanza debe escuchar: ahí puede haber más motivos. Antes de la encuesta, en los chats ya se veían otros pedidos que no hay en el catálogo: figuras de gatos y agendas.</p>
+    </div>
+  </div>
+</section>
+
+<section id="comparacion">
+  <div class="kicker">Antes y después</div>
+  <h2>El mensaje nuevo <em>funcionó mejor</em></h2>
+  <div class="cmp">
+    <div class="graf viejo">
+      <h3>11 dic · primera encuesta</h3>
+      <p class="sub">"¿Qué te detuvo?" · una sola opción · mensaje corto</p>
+      <b class="big">1 de 15</b>
+      <p>respondió (7 %).</p>
+    </div>
+    <div class="graf nuevo">
+      <h3>12 dic · encuesta de Esperanza</h3>
+      <p class="sub">Su voz, con el nombre de cada persona · varias opciones · agradecimiento</p>
+      <b class="big">17 de 101</b>
+      <p>respondieron (17 %) en menos de dos horas. De las 14 que no habían contestado ayer, 2 contestaron hoy.</p>
+    </div>
+  </div>
+</section>
+
+<section id="hallazgos">
+  <div class="kicker">Lo que encontramos</div>
+  <h2>Qué nos dicen <em>las respuestas</em></h2>
+  <div class="hall">
+    <div><b>7 de 13</b><p>de quienes dieron un motivo dicen que <strong>no era el momento</strong>. El interés existe, pero no estaban comprando ahora. Esas personas se pueden recuperar más adelante.</p></div>
+    <div><b>4 de 13</b><p>hablan del <strong>precio</strong>. Una lo dijo bonito: "lo que cuesta lo vale", pero hoy no le alcanza. Falta una pieza de entrada más económica.</p></div>
+    <div><b>0</b><p>se quejaron del envío, de los tiempos de entrega o de la página. <strong>La logística y la tienda no son el freno</strong>, por lo menos según lo que dicen las clientas.</p></div>
+  </div>
+  <ol class="recos" style="margin-top:20px">
+    <li><b>La gente quiere a Esperanza y su obra.</b> Las respuestas son cariñosas, nadie se molestó por el mensaje y varias prometen volver. La marca deja buena impresión aunque no haya venta.</li>
+    <li><b>"No era el momento" pide seguimiento, no descuento.</b> A estas personas no hay que bajarles el precio: hay que volver a escribirles en una fecha con sentido, por ejemplo en enero para regalos de cumpleaños o en mayo para el Día de la Madre.</li>
+    <li><b>El precio frena a una de cada tres.</b> Hoy la pieza más económica cuesta $127.500. Una línea pequeña, por debajo de $80.000, abriría la puerta a quien quiere algo de Esperanza y no le alcanza.</li>
+    <li><b>Todavía hay ventas por atender.</b> Una clienta preguntó dónde ver los productos, otra está a punto de comprar una libreta, y hay audios sin escuchar. Responder rápido es lo más importante de esta semana.</li>
+  </ol>
+</section>
+
+<section id="pendientes">
+  <div class="kicker">Para Esperanza · esta semana</div>
+  <h2>Chats que <em>esperan respuesta</em></h2>
+  <table>
+    <tr><th>Qué pasó en el chat</th><th>Chats</th><th style="text-align:left">Qué hacer</th></tr>
+    <tr><td>Preguntó "¿dónde puedo ver los productos?"</td><td class="n">1</td><td style="text-align:left">Responder hoy con 3 fotos y sus precios por escrito, y el enlace a la tienda.</td></tr>
+    <tr><td>Iba a comprar una libreta personalizada</td><td class="n">1</td><td style="text-align:left">Preguntarle si ya hizo el pedido y ayudarle a terminarlo.</td></tr>
+    <tr><td>Mandó un audio</td><td class="n">4</td><td style="text-align:left">Escuchar y responder (uno dura más de 2 minutos, y otro es del 7 dic sin respuesta).</td></tr>
+    <tr><td>Marcó "Otra razón" sin explicar</td><td class="n">2</td><td style="text-align:left">Preguntar con cariño: "¿Me cuentas cuál fue?"</td></tr>
+    <tr><td>Dijo "más adelante me pondré en contacto"</td><td class="n">1</td><td style="text-align:left">Agradecer y dejarla tranquila. Volver a escribirle en enero.</td></tr>
+    <tr><td>Preguntó si Esperanza da clases</td><td class="n">1</td><td style="text-align:left">Responderle sí o no. Puede ser un negocio aparte.</td></tr>
+    <tr><td>Contacto que parece personal, no un cliente</td><td class="n">1</td><td style="text-align:left">Revisar: su respuesta no tiene que ver con la encuesta.</td></tr>
+  </table>
+  <div class="pend"><b>Los nombres de cada chat</b> están en la lista interna de We Rock, no en este informe. Se los pasamos a Esperanza por aparte.</div>
+</section>
+
+<section id="siguiente">
+  <div class="kicker">Lo que sigue</div>
+  <h2>Próximos <em>pasos</em></h2>
+  <ol class="recos">
+    <li><b>Hoy y mañana:</b> responder los 11 chats pendientes de la tabla anterior.</li>
+    <li><b>14 dic:</b> volvemos a leer los votos. Las encuestas siguen abiertas y llegan respuestas durante varios días. Actualizamos este informe con el conteo final.</li>
+    <li><b>Enero:</b> mensaje corto a quienes dijeron "no era el momento" y "más adelante", con una pieza y su precio.</li>
+    <li><b>Para la próxima pauta:</b> mostrar 3 piezas con foto y precio desde el primer mensaje, responder en las primeras horas y tener una pieza de entrada más económica.</li>
+  </ol>
+</section>
+
+<footer>
+  Informe preparado por We Rock · Fuente: WhatsApp Business de Esperanza Arcila, leído chat por chat el 12 dic 2026 a las 8:30 p. m. Los nombres de las clientas se guardan aparte, solo para uso interno. Las cifras pueden subir: la encuesta sigue abierta.
+</footer>
+</div>
+</body>
+</html>
