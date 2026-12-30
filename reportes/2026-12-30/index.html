@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Informe Nº07 · Balance y propuesta de enero · Esperanza Arcila · 30 dic 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--crema:#FBF6EE;--papel:#fff;--tinta:#2B1D17;--suave:#6b5a50;--linea:#e7dccd;--vino:#5C1F2E;--teal:#1FA898;--rosa:#E8418A;--naranja:#F06A1E;--morado:#7A3E9A}
+*{box-sizing:border-box}
+body{margin:0;background:var(--crema);color:var(--tinta);font:16px/1.6 Manrope,system-ui,sans-serif}
+.wrap{max-width:980px;margin:0 auto;padding:40px 20px 80px}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.15;margin:0}
+h1{font-size:clamp(34px,6vw,56px);letter-spacing:-.01em}
+h1 em,h2 em{font-style:italic;font-weight:400;color:var(--vino)}
+h2{font-size:30px;margin-bottom:14px}
+h3{font-size:20px;margin-bottom:6px}
+.kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--suave);font-weight:700}
+header{border-bottom:2px solid var(--tinta);padding-bottom:24px;margin-bottom:36px}
+header .meta{display:flex;flex-wrap:wrap;gap:8px 28px;margin-top:16px;color:var(--suave);font-size:14px}
+section{margin:0 0 52px;break-inside:avoid}
+.lead{font-size:19px;max-width:760px}
+.simple{background:var(--papel);border-left:6px solid var(--teal);padding:22px 26px;border-radius:4px;margin:22px 0}
+.simple p{margin:.4em 0}
+.simple strong{color:var(--vino)}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:20px}
+.kpi{background:var(--papel);border:1px solid var(--linea);border-radius:6px;padding:18px}
+.kpi b{display:block;font-family:Fraunces,serif;font-size:34px;font-weight:600;line-height:1.1}
+.kpi span{font-size:13px;color:var(--suave)}
+.kpi.ok b{color:var(--teal)} .kpi.alerta b{color:var(--naranja)} .kpi.cero b{color:var(--rosa)}
+table{width:100%;border-collapse:collapse;background:var(--papel);border:1px solid var(--linea);font-size:15px}
+th,td{padding:11px 14px;text-align:right;border-bottom:1px solid var(--linea)}
+th:first-child,td:first-child{text-align:left}
+th{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--suave);font-weight:700;background:#fdfaf5}
+td.n{font-variant-numeric:tabular-nums}
+.camp{display:grid;grid-template-columns:150px 1fr;gap:22px;background:var(--papel);border:1px solid var(--linea);border-radius:6px;padding:20px;margin-bottom:16px}
+.camp img{width:150px;border-radius:4px;display:block}
+.tag{display:inline-block;font-size:12px;font-weight:700;padding:3px 10px;border-radius:99px;margin-left:8px;vertical-align:middle}
+.tag.ok{background:#dff4f1;color:#0f6f64}.tag.mal{background:#fde7d9;color:#a8430c}.tag.prog{background:#efe6f5;color:var(--morado)}
+.mini{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:12px}
+.mini div{background:var(--crema);border-radius:4px;padding:10px 12px}
+.mini b{display:block;font-size:20px;font-family:Fraunces,serif}
+.mini span{font-size:12px;color:var(--suave)}
+.embudo{display:flex;flex-direction:column;gap:8px;margin-top:16px}
+.paso{display:grid;grid-template-columns:220px 1fr 90px;align-items:center;gap:14px}
+.barra{height:26px;background:var(--linea);border-radius:3px;overflow:hidden}
+.barra i{display:block;height:100%;background:var(--teal)}
+.paso.rojo .barra i{background:var(--rosa)}
+.paso b{text-align:right;font-variant-numeric:tabular-nums}
+.ig{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin-top:16px}
+.ig figure{margin:0;font-size:12px;color:var(--suave)}
+.ig img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:3px;display:block}
+.ig .falta img{opacity:.35;filter:grayscale(1)}
+.ig figcaption b{color:var(--tinta)}
+ol.recos{padding-left:0;list-style:none;counter-reset:r}
+ol.recos li{counter-increment:r;background:var(--papel);border:1px solid var(--linea);border-radius:6px;padding:18px 20px 18px 70px;position:relative;margin-bottom:12px}
+ol.recos li::before{content:counter(r);position:absolute;left:20px;top:14px;font-family:Fraunces,serif;font-size:34px;color:var(--vino)}
+.nota{font-size:13px;color:var(--suave)}
+footer{border-top:1px solid var(--linea);padding-top:18px;font-size:13px;color:var(--suave)}
+@media (max-width:720px){.kpis{grid-template-columns:repeat(2,1fr)}.camp{grid-template-columns:1fr}.ig{grid-template-columns:repeat(3,1fr)}.paso{grid-template-columns:120px 1fr 60px}table{font-size:13px}th,td{padding:8px}}
+@media print{body{background:#fff}.wrap{padding:0 10mm}section{margin-bottom:28px}.kpi,.camp,table,.simple,ol.recos li{border-color:#ddd}}
+.tl{list-style:none;padding:0;margin:18px 0 0;border-left:3px solid var(--linea)}
+.tl li{position:relative;padding:0 0 16px 24px}
+.tl li::before{content:"";position:absolute;left:-8px;top:6px;width:13px;height:13px;border-radius:50%;background:var(--papel);border:3px solid var(--teal)}
+.tl li.hoy::before{background:var(--rosa);border-color:var(--rosa)}
+.tl li.meta::before{background:var(--vino);border-color:var(--vino)}
+.tl li>b:first-child{display:block;font-family:Fraunces,serif;font-size:18px}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px}
+.duo .camp{grid-template-columns:120px 1fr;margin:0}
+.duo .camp img{width:120px}
+.cat{display:grid;grid-template-columns:1.25fr 1fr;gap:24px;align-items:center}
+.cat img{width:100%;border-radius:6px;border:1px solid var(--linea)}
+.guion{background:#e7f6f3;border-radius:10px 10px 10px 2px;padding:14px 18px;margin:10px 0;max-width:560px;font-size:16px}
+.guion small{display:block;color:var(--suave);font-size:12px;margin-bottom:4px}
+.llenar td:last-child{min-width:140px;border-left:1px dashed var(--linea)}
+.ig{grid-template-columns:repeat(9,1fr)}
+.ig figure.prog img{outline:3px solid var(--morado);outline-offset:-3px}
+.per td:nth-child(2),.per th:nth-child(2){text-align:left}
+.per td:nth-child(2),.per th:nth-child(2){text-align:left}
+.bloques{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px}
+.bloque{background:var(--papel);border:1px solid var(--linea);border-radius:6px;padding:20px;border-top:6px solid var(--teal)}
+.bloque.acu{border-top-color:var(--vino)}
+.bq-tit{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:12px}
+.bq-tit span{font-family:Fraunces,serif;font-size:22px;font-weight:600}
+.bq-tit small{color:var(--suave);font-size:13px}
+.bq-kpis{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:14px}
+.bq-kpis div{background:var(--crema);border-radius:4px;padding:10px 12px}
+.bq-kpis b{display:block;font-family:Fraunces,serif;font-size:24px;line-height:1.1}
+.bloque.sem .bq-kpis b{color:#0f6f64}.bloque.acu .bq-kpis b{color:var(--vino)}
+.bq-kpis span{font-size:12px;color:var(--suave)}
+.bq-t{border:0;font-size:14px}.bq-t td{padding:7px 4px}
+@media (max-width:720px){.bloques{grid-template-columns:1fr}.bq-t{display:table}}
+.btn{display:inline-block;background:var(--vino);color:#fff;text-decoration:none;padding:10px 18px;border-radius:99px;font-weight:700;font-size:14px}
+@media (max-width:720px){table{display:block;overflow-x:auto}.duo .camp{grid-template-columns:1fr}.duo,.cat{grid-template-columns:1fr}.ig{grid-template-columns:repeat(3,1fr)}}
+table.det{display:block;overflow-x:auto;font-size:13px}table.det th,table.det td{padding:8px 9px;white-space:nowrap}
+</style>
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body>
+<div class="wrap">
+<header>
+<div class="kicker">Informe Nº07 · We Rock para Esperanza Arcila</div>
+<h1>Balance de la pauta y <em>propuesta de enero</em></h1>
+<div class="meta"><span>Periodo: 18 nov al 29 dic 2026</span><span>Fuente: Administrador de anuncios de Meta</span><span>30 dic 2026</span></div>
+</header>
+
+<section>
+<p class="lead">La gente sí llega: 128 personas escribieron y 587 visitaron la tienda. Lo que falta es convertir esas conversaciones en ventas. Por eso en enero proponemos no invertir en anuncios nuevos y vender primero a quienes ya la conocen.</p>
+<div class="kpis">
+<div class="kpi"><b>$745.254</b><span>Invertido en anuncios</span></div>
+<div class="kpi ok"><b>128</b><span>Conversaciones por WhatsApp</span></div>
+<div class="kpi ok"><b>587</b><span>Visitas a la tienda</span></div>
+<div class="kpi cero"><b>≈ 0</b><span>Ventas atribuibles a los anuncios</span></div>
+</div>
+</section>
+
+<section>
+<h2>Resultados por campaña</h2>
+<table>
+<thead><tr><th>Campaña</th><th>Invertido</th><th>Resultado</th><th>Costo</th></tr></thead>
+<tbody>
+<tr><td>C1 WhatsApp</td><td class="n">$185.857</td><td class="n">45 chats</td><td class="n">$4.130</td></tr>
+<tr><td>C2 Tienda</td><td class="n">$41.082</td><td class="n">587 visitas</td><td class="n">$70</td></tr>
+<tr><td>C3 Remarketing</td><td class="n">$108</td><td class="n">sin resultado</td><td class="n">·</td></tr>
+<tr><td>C4 Empresas</td><td class="n">$86.847</td><td class="n">16 chats</td><td class="n">$5.428</td></tr>
+<tr><td>C5 Navidad personas</td><td class="n">$244.029</td><td class="n">41 chats</td><td class="n">$5.952</td></tr>
+<tr><td>C6 Navidad</td><td class="n">$93.476</td><td class="n">9 chats</td><td class="n">$10.386</td></tr>
+<tr><td>C7 Reel «Me olvidé de vivir»</td><td class="n">$93.855</td><td class="n">17 chats</td><td class="n">$5.521</td></tr>
+<tr><th>Total</th><th>$745.254</th><th>128 chats y 587 visitas</th><th>≈ $5.500 por chat</th></tr>
+</tbody>
+</table>
+<p class="nota">Las dos ventas de la tienda en diciembre (≈ $648.000) llegaron por Google y por entrada directa, no por los anuncios, y así se reportan.</p>
+</section>
+
+<section>
+<h2>Qué aprendimos</h2>
+<ol class="recos">
+<li><strong>Conseguir conversaciones no es el problema.</strong> Cuestan unos $5.500 cada una, un buen precio. Lo que falta es el paso siguiente: responder rápido, preguntar para quién es el regalo, mostrar 3 piezas con precio y enviar el link de pago.</li>
+<li><strong>Su obra es un regalo con intención.</strong> Una pieza pintada a mano de $130.000 a $190.000 no se compra por impulso al ver un anuncio. Se vende mejor con cercanía, historia y confianza.</li>
+<li><strong>Meta buscó el público más barato.</strong> En Navidad, el 75 % de la inversión se fue a mayores de 55 años, que escriben pero compran poco por chat.</li>
+<li><strong>Enero es temporada baja</strong> para regalos. Es el momento de cuidar la plata y vender a quien ya la conoce.</li>
+<li><strong>Falta medir bien.</strong> El aviso de pagos de Wompi no está conectado a la tienda, así que algunas ventas pagadas aparecen como canceladas.</li>
+</ol>
+</section>
+
+<section>
+<h2>Propuesta de enero: <em>vender con lo que ya tenemos</em></h2>
+<div class="simple"><p><strong>Sin anuncios nuevos en enero</strong> hasta que el chat esté vendiendo. Primero se vende a quien ya escribió.</p></div>
+<ol class="recos">
+<li><strong>Volver a escribirles a los 229 contactos.</strong> Son los 128 de los anuncios y los 101 de noviembre. Un mensaje personal con su nombre y «envío incluido en enero», con 3 fotos y precio. Antes, un mensaje así tuvo 17 % de respuesta. Meta: 3 ventas sin pagar anuncios.</li>
+<li><strong>Encargos personalizados: «Tu mascota pintada a mano».</strong> Los perros fueron el público que mejor respondió fuera de Navidad. Se aparta con el 50 %.</li>
+<li><strong>Talleres de pintura con Esperanza en Cajicá.</strong> Grupos de 6 a 8 personas, materiales y café incluidos, y cada quien se lleva su pieza. Su historia se disfruta más en persona. Precio a definir juntos.</li>
+<li><strong>Venta en persona y aliados.</strong> Mercados artesanales de la Sabana, tiendas de diseño, regalos de empresa con las libretas de $45.000 y la entrevista con el periodista.</li>
+<li><strong>Un guion fijo para los chats.</strong> Contestar en menos de 15 minutos, preguntar para quién es, mostrar 3 fotos con precio y enviar el link de pago. Cada venta se anota con su origen.</li>
+</ol>
+<p>Cuando haya 3 ventas por chat, volvemos a los anuncios con poca inversión, hacia la tienda o los encargos.</p>
+</section>
+
+<section>
+<h2>Para definir juntos</h2>
+<ul>
+<li>¿Alguno de los chats de finales de diciembre terminó en compra? ¿Qué preguntaban más?</li>
+<li>¿Cuántas piezas puede pintar por semana?</li>
+<li>¿Le gustaría hacer talleres y pintar mascotas por encargo?</li>
+<li>¿Cuánto desea invertir en enero?</li>
+<li>Conectar el aviso de pagos de Wompi con la tienda (lo guiamos paso a paso).</li>
+</ul>
+</section>
+
+<footer>We Rock · firma de marketing y tecnología · Cajicá · Informe preparado el 30 de diciembre de 2026.</footer>
+</div>
+</body>
+</html>
