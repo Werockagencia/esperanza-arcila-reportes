@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Acta de la sesión · Esperanza Arcila · 30 dic 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--crema:#FBF6EE;--papel:#fff;--tinta:#2B1D17;--suave:#6b5a50;--linea:#e7dccd;--vino:#5C1F2E;--teal:#1FA898;--rosa:#E8418A;--naranja:#F06A1E;--morado:#7A3E9A}
+*{box-sizing:border-box}
+body{margin:0;background:var(--crema);color:var(--tinta);font:16px/1.6 Manrope,system-ui,sans-serif}
+.wrap{max-width:980px;margin:0 auto;padding:40px 20px 80px}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.15;margin:0}
+h1{font-size:clamp(34px,6vw,56px);letter-spacing:-.01em}
+h1 em,h2 em{font-style:italic;font-weight:400;color:var(--vino)}
+h2{font-size:30px;margin-bottom:14px}
+h3{font-size:20px;margin-bottom:6px}
+.kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--suave);font-weight:700}
+header{border-bottom:2px solid var(--tinta);padding-bottom:24px;margin-bottom:36px}
+header .meta{display:flex;flex-wrap:wrap;gap:8px 28px;margin-top:16px;color:var(--suave);font-size:14px}
+section{margin:0 0 52px;break-inside:avoid}
+.lead{font-size:19px;max-width:760px}
+.simple{background:var(--papel);border-left:6px solid var(--teal);padding:22px 26px;border-radius:4px;margin:22px 0}
+.simple p{margin:.4em 0}
+.simple strong{color:var(--vino)}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:20px}
+.kpi{background:var(--papel);border:1px solid var(--linea);border-radius:6px;padding:18px}
+.kpi b{display:block;font-family:Fraunces,serif;font-size:34px;font-weight:600;line-height:1.1}
+.kpi span{font-size:13px;color:var(--suave)}
+.kpi.ok b{color:var(--teal)} .kpi.alerta b{color:var(--naranja)} .kpi.cero b{color:var(--rosa)}
+table{width:100%;border-collapse:collapse;background:var(--papel);border:1px solid var(--linea);font-size:15px}
+th,td{padding:11px 14px;text-align:right;border-bottom:1px solid var(--linea)}
+th:first-child,td:first-child{text-align:left}
+th{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--suave);font-weight:700;background:#fdfaf5}
+td.n{font-variant-numeric:tabular-nums}
+.camp{display:grid;grid-template-columns:150px 1fr;gap:22px;background:var(--papel);border:1px solid var(--linea);border-radius:6px;padding:20px;margin-bottom:16px}
+.camp img{width:150px;border-radius:4px;display:block}
+.tag{display:inline-block;font-size:12px;font-weight:700;padding:3px 10px;border-radius:99px;margin-left:8px;vertical-align:middle}
+.tag.ok{background:#dff4f1;color:#0f6f64}.tag.mal{background:#fde7d9;color:#a8430c}.tag.prog{background:#efe6f5;color:var(--morado)}
+.mini{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:12px}
+.mini div{background:var(--crema);border-radius:4px;padding:10px 12px}
+.mini b{display:block;font-size:20px;font-family:Fraunces,serif}
+.mini span{font-size:12px;color:var(--suave)}
+.embudo{display:flex;flex-direction:column;gap:8px;margin-top:16px}
+.paso{display:grid;grid-template-columns:220px 1fr 90px;align-items:center;gap:14px}
+.barra{height:26px;background:var(--linea);border-radius:3px;overflow:hidden}
+.barra i{display:block;height:100%;background:var(--teal)}
+.paso.rojo .barra i{background:var(--rosa)}
+.paso b{text-align:right;font-variant-numeric:tabular-nums}
+.ig{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin-top:16px}
+.ig figure{margin:0;font-size:12px;color:var(--suave)}
+.ig img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:3px;display:block}
+.ig .falta img{opacity:.35;filter:grayscale(1)}
+.ig figcaption b{color:var(--tinta)}
+ol.recos{padding-left:0;list-style:none;counter-reset:r}
+ol.recos li{counter-increment:r;background:var(--papel);border:1px solid var(--linea);border-radius:6px;padding:18px 20px 18px 70px;position:relative;margin-bottom:12px}
+ol.recos li::before{content:counter(r);position:absolute;left:20px;top:14px;font-family:Fraunces,serif;font-size:34px;color:var(--vino)}
+.nota{font-size:13px;color:var(--suave)}
+footer{border-top:1px solid var(--linea);padding-top:18px;font-size:13px;color:var(--suave)}
+@media (max-width:720px){.kpis{grid-template-columns:repeat(2,1fr)}.camp{grid-template-columns:1fr}.ig{grid-template-columns:repeat(3,1fr)}.paso{grid-template-columns:120px 1fr 60px}table{font-size:13px}th,td{padding:8px}}
+@media print{body{background:#fff}.wrap{padding:0 10mm}section{margin-bottom:28px}.kpi,.camp,table,.simple,ol.recos li{border-color:#ddd}}
+.tl{list-style:none;padding:0;margin:18px 0 0;border-left:3px solid var(--linea)}
+.tl li{position:relative;padding:0 0 16px 24px}
+.tl li::before{content:"";position:absolute;left:-8px;top:6px;width:13px;height:13px;border-radius:50%;background:var(--papel);border:3px solid var(--teal)}
+.tl li.hoy::before{background:var(--rosa);border-color:var(--rosa)}
+.tl li.meta::before{background:var(--vino);border-color:var(--vino)}
+.tl li>b:first-child{display:block;font-family:Fraunces,serif;font-size:18px}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px}
+.duo .camp{grid-template-columns:120px 1fr;margin:0}
+.duo .camp img{width:120px}
+.cat{display:grid;grid-template-columns:1.25fr 1fr;gap:24px;align-items:center}
+.cat img{width:100%;border-radius:6px;border:1px solid var(--linea)}
+.guion{background:#e7f6f3;border-radius:10px 10px 10px 2px;padding:14px 18px;margin:10px 0;max-width:560px;font-size:16px}
+.guion small{display:block;color:var(--suave);font-size:12px;margin-bottom:4px}
+.llenar td:last-child{min-width:140px;border-left:1px dashed var(--linea)}
+.ig{grid-template-columns:repeat(9,1fr)}
+.ig figure.prog img{outline:3px solid var(--morado);outline-offset:-3px}
+.per td:nth-child(2),.per th:nth-child(2){text-align:left}
+.per td:nth-child(2),.per th:nth-child(2){text-align:left}
+.bloques{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px}
+.bloque{background:var(--papel);border:1px solid var(--linea);border-radius:6px;padding:20px;border-top:6px solid var(--teal)}
+.bloque.acu{border-top-color:var(--vino)}
+.bq-tit{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:12px}
+.bq-tit span{font-family:Fraunces,serif;font-size:22px;font-weight:600}
+.bq-tit small{color:var(--suave);font-size:13px}
+.bq-kpis{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:14px}
+.bq-kpis div{background:var(--crema);border-radius:4px;padding:10px 12px}
+.bq-kpis b{display:block;font-family:Fraunces,serif;font-size:24px;line-height:1.1}
+.bloque.sem .bq-kpis b{color:#0f6f64}.bloque.acu .bq-kpis b{color:var(--vino)}
+.bq-kpis span{font-size:12px;color:var(--suave)}
+.bq-t{border:0;font-size:14px}.bq-t td{padding:7px 4px}
+@media (max-width:720px){.bloques{grid-template-columns:1fr}.bq-t{display:table}}
+.btn{display:inline-block;background:var(--vino);color:#fff;text-decoration:none;padding:10px 18px;border-radius:99px;font-weight:700;font-size:14px}
+@media (max-width:720px){table{display:block;overflow-x:auto}.duo .camp{grid-template-columns:1fr}.duo,.cat{grid-template-columns:1fr}.ig{grid-template-columns:repeat(3,1fr)}}
+table.det{display:block;overflow-x:auto;font-size:13px}table.det th,table.det td{padding:8px 9px;white-space:nowrap}
+</style>
+<style>.acc td,.acc th{text-align:left;vertical-align:top}.acc td:nth-child(3){white-space:nowrap}</style>
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body>
+<div class="wrap">
+<header>
+<div class="kicker">Acta de sesión · We Rock para Esperanza Arcila</div>
+<h1>Sesión de balance y <em>plan de enero</em></h1>
+<div class="meta"><span>30 de diciembre de 2026</span><span>Videollamada</span><span>Asistentes: Esperanza Arcila y David Higuera (We Rock)</span></div>
+</header>
+
+<section>
+<h2>Temas tratados</h2>
+<ol class="recos">
+<li><strong>Resultados de la pauta del 18 de noviembre al 29 de diciembre.</strong> $745.254 invertidos, 128 conversaciones por WhatsApp y 587 visitas a la tienda, con un costo cercano a $5.500 por chat. Las ventas de diciembre no vinieron de los anuncios. El detalle está en el informe Nº07, que va adjunto.</li>
+<li><strong>Cómo llegaron los chats.</strong> Muchas personas preguntaban primero por el domicilio, porque el anuncio traía esa pregunta precargada. Algunas eran de zonas lejanas, como Mosquera, donde el valor del envío frenó la compra. El público y la pregunta inicial se ajustan.</li>
+<li><strong>Cómo contestar.</strong> Esperanza comentó que en algunos casos no tenía claro qué responder. Se acordó entregarle una guía con las respuestas exactas para cada momento de la conversación.</li>
+<li><strong>Las libretas.</strong> Se venden solo rayadas, desde $45.000. Ya no hay opción de personalizarlas ni de cambiar las hojas.</li>
+<li><strong>Calidad de las libretas encargadas.</strong> Esperanza contó que el último pedido llegó con fallas: cortes mal hechos, medidas que no corresponden y distinto número de hojas. We Rock le compartió un contacto alternativo de imprenta, Grafiteco, para los próximos pedidos.</li>
+<li><strong>Ideas para 2027.</strong> Fechas especiales (Día de la Mujer, Día de la Secretaria, Día de la Madre) con combos de piezas, para validar en enero.</li>
+</ol>
+</section>
+
+<section>
+<h2>Acuerdos</h2>
+<ol class="recos">
+<li>En enero queda <strong>una sola campaña, solo de libretas rayadas desde $45.000</strong> (Colibrí, Delfín, Dinosaurio y Árbol de Navidad). Las demás campañas siguen apagadas.</li>
+<li>La pregunta precargada pasa a ser <strong>«Quiero ver las libretas de $45.000»</strong>. El envío se cotiza después de que la persona escoge.</li>
+<li>El <strong>público</strong> se enfoca en personas a las que les gusta el arte, el diseño y la decoración, en el norte de Bogotá, Chía y Cajicá, sin zonas lejanas.</li>
+<li>We Rock entrega un <strong>catálogo nuevo de libretas</strong>, fotos sueltas de cada diseño y una <strong>guía de respuestas para WhatsApp</strong>.</li>
+<li><strong>Seguimiento en la quincena</strong> a quienes preguntaron y no compraron.</li>
+<li>Se hace una <strong>prueba de la campaña de libretas con $100.000</strong> hasta el jueves siguiente (7 de enero). Con lo que pase en esos días se decide si se invierte más.</li>
+<li>We Rock le compartió a Esperanza un <strong>contacto alternativo de imprenta: Grafiteco</strong>, para fabricar las próximas libretas.</li>
+</ol>
+</section>
+
+<section>
+<h2>Acciones</h2>
+<table class="acc">
+<thead><tr><th>Acción</th><th>Responsable</th><th>Fecha</th></tr></thead>
+<tbody>
+<tr><td>Enviar el catálogo de libretas, las fotos sueltas y la guía de respuestas</td><td>We Rock</td><td>Hecho el 30 dic</td></tr>
+<tr><td>Guardar las respuestas rápidas en WhatsApp Business (lo hacemos juntos)</td><td>Esperanza y We Rock</td><td>31 dic</td></tr>
+<tr><td>Confirmar cuántas libretas hay de cada diseño</td><td>Esperanza</td><td>31 dic</td></tr>
+<tr><td>Confirmar el valor del envío por ciudad y el medio de pago (enlace o transferencia)</td><td>Esperanza</td><td>31 dic</td></tr>
+<tr><td>Compartir el contacto alternativo de imprenta (Grafiteco)</td><td>We Rock</td><td>Hecho el 30 dic</td></tr>
+<tr><td>Preparar y encender la prueba de la campaña de libretas con $100.000, el público y la pregunta nuevos</td><td>We Rock</td><td>Programada: corre del 31 dic al jueves 7 ene</td></tr>
+<tr><td>Revisar a los 5 días cuántos chats terminan en venta y ajustar</td><td>We Rock</td><td>7 ene</td></tr>
+<tr><td>Seguimiento a quienes preguntaron y no compraron</td><td>Esperanza, con mensajes de la guía</td><td>15 y 30 ene</td></tr>
+<tr><td>Conectar el aviso de pagos de Wompi con la tienda</td><td>Esperanza, guiada por We Rock</td><td>enero</td></tr>
+<tr><td>Proponer el calendario de fechas especiales 2027 y sus combos</td><td>We Rock</td><td>reunión de enero</td></tr>
+</tbody>
+</table>
+</section>
+
+<footer>We Rock · firma de marketing y tecnología · Cajicá · Acta preparada el 30 de diciembre de 2026.</footer>
+</div>
+</body>
+</html>
